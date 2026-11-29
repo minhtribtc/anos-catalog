@@ -1,9 +1,9 @@
 {
   "formatVersion": 1,
   "catalogId": "anos.official",
-  "sequence": 6,
-  "generatedAt": "2026-11-29T17:51:53Z",
-  "expiresAt": "2026-12-29T17:51:53Z",
+  "sequence": 7,
+  "generatedAt": "2026-11-29T18:29:50Z",
+  "expiresAt": "2026-12-29T18:29:50Z",
   "releases": [
     {
       "version": "2.2.0",
@@ -68,6 +68,19 @@
       "releaseNotes": {
         "vi": "Tệp hệ thống cho phép System Admin xác thực lại và quản lý tệp của máy chủ từ một địa chỉ HTTPS quản trị riêng.",
         "en": "System Files lets System Admins reauthenticate to manage host files from a separate administration HTTPS address."
+      }
+    },
+    {
+      "version": "3.2.0",
+      "channel": "stable",
+      "minFrom": "2.4.0",
+      "size": 12760104,
+      "sha256": "90d2156eb2edf1788d0a204420418122ee06c824f28f63da9e8c0e2b5b5755e1",
+      "file": "anos_3.2.0_amd64.deb",
+      "publishedAt": "2026-11-29T18:29:50Z",
+      "releaseNotes": {
+        "vi": "Chọn Desktop hoặc Launchpad sau khi đăng nhập, khi chế độ Tập trung hết cửa sổ hiển thị và sau khi tải lại hoặc mở khóa. Khay thông báo trượt từ bên phải và hiển thị nội dung theo từng sự kiện. Khôi phục lọc theo trạng thái đọc, lọc theo ứng dụng và xem thêm. Trong Desktop, tab thư mục của Tệp nằm cùng hàng với tên và các nút của cửa sổ, dành thêm chỗ cho danh sách tệp.",
+        "en": "Choose Desktop or Launchpad after sign-in, when the last visible window leaves Focus mode, and after reloading or unlocking. The notification drawer slides in from the right and shows each event's details. Read-state filters, app filters and pagination are restored. In the Desktop, Files tabs share the title bar with the app name and window controls, leaving more room for files."
       }
     }
   ]
