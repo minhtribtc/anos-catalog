@@ -1,9 +1,9 @@
 {
   "formatVersion": 1,
   "catalogId": "anos.official",
-  "sequence": 53,
-  "generatedAt": "2026-11-29T18:16:09Z",
-  "expiresAt": "2026-12-29T18:16:09Z",
+  "sequence": 54,
+  "generatedAt": "2026-11-29T18:27:37Z",
+  "expiresAt": "2026-12-29T18:27:37Z",
   "publishers": [
     {
       "keyId": "82b6e931e888fc41",
@@ -1103,6 +1103,20 @@
           "releaseNotes": {
             "vi": "Trong Desktop, tab thư mục của Tệp nằm cùng hàng với tên và các nút của cửa sổ, dành thêm chỗ cho danh sách tệp.",
             "en": "In the Desktop, Files tabs share the title bar with the app name and window controls, leaving more room for files."
+          }
+        },
+        {
+          "version": "3.3.0",
+          "sequence": 1795976846,
+          "kind": "ui",
+          "channel": "stable",
+          "file": "desktop-ui-3.3.0.anospkg",
+          "size": 646144,
+          "sha256": "714175d8a6a44e8675dd66d4ae1487a29396e276b8e0a6435b5ab220cde2673a",
+          "minAnOS": "3.2.0",
+          "releaseNotes": {
+            "vi": "Chọn Desktop hoặc Launchpad sau khi đăng nhập, khi chế độ Tập trung hết cửa sổ hiển thị và sau khi tải lại hoặc mở khóa.",
+            "en": "Choose Desktop or Launchpad after sign-in, when the last visible window leaves Focus mode, and after reloading or unlocking."
           }
         }
       ]
