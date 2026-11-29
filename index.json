@@ -1,9 +1,9 @@
 {
   "formatVersion": 1,
   "catalogId": "anos.official",
-  "sequence": 46,
-  "generatedAt": "2026-11-29T17:24:14Z",
-  "expiresAt": "2026-12-29T17:24:14Z",
+  "sequence": 47,
+  "generatedAt": "2026-11-29T17:25:27Z",
+  "expiresAt": "2026-12-29T17:25:27Z",
   "publishers": [
     {
       "keyId": "82b6e931e888fc41",
@@ -719,6 +719,20 @@
           "releaseNotes": {
             "vi": "Cài đặt Giao diện nhóm riêng các tùy chọn Dock, Launchpad và Desktop. Các tùy chỉnh ít dùng của Dock nằm trong mục Tùy chỉnh thêm.",
             "en": "Appearance settings now group Dock, Launchpad and Desktop options separately. Less common Dock settings are under Advanced options."
+          }
+        },
+        {
+          "version": "3.0.2",
+          "sequence": 1795973112,
+          "kind": "ui",
+          "channel": "stable",
+          "file": "settings-ui-3.0.2.anospkg",
+          "size": 610304,
+          "sha256": "d0556d27d2f0ce2a8c82c01d8d754c46c2a2d0c8fe233718a07e81c317d21cf4",
+          "minAnOS": "3.0.0",
+          "releaseNotes": {
+            "vi": "Thanh Widget báo đúng khi chưa chọn tiện ích, giữ tiêu điểm bàn phím khi mở danh sách và báo khi đã đạt giới hạn lưu. Đồng hồ được tải cùng thanh Widget. Thanh Widget mặc định ở bên phải. Vị trí đã lưu theo tài khoản vẫn được giữ. Quản trị viên có thể thêm widget Thông tin hệ thống để xem mức dùng CPU, RAM, dung lượng ổ dữ liệu AnOS và tốc độ nhận/gửi của mạng.",
+            "en": "The widget rail shows the correct empty state, keeps keyboard focus when opening the list and explains when the saved widget limit is reached. The clock loads with the widget rail. The widget rail defaults to the right and retains the position already saved for the account. System administrators can add a widget showing CPU and RAM usage, AnOS data disk space, and network receive and send rates."
           }
         }
       ]
