@@ -1,9 +1,9 @@
 {
   "formatVersion": 1,
   "catalogId": "anos.official",
-  "sequence": 56,
-  "generatedAt": "2026-11-29T19:03:37Z",
-  "expiresAt": "2026-12-29T19:03:37Z",
+  "sequence": 57,
+  "generatedAt": "2026-11-29T19:06:00Z",
+  "expiresAt": "2026-12-29T19:06:00Z",
   "publishers": [
     {
       "keyId": "82b6e931e888fc41",
@@ -385,6 +385,20 @@
           }
         },
         {
+          "version": "2.3.2",
+          "sequence": 1795979101,
+          "kind": "backend",
+          "channel": "stable",
+          "file": "files-backend-2.3.2.anospkg",
+          "size": 9783296,
+          "sha256": "0c6123060ed8a465025835149bfd9fb3ce6a5be5c7dec97bdb5f129c22a077fc",
+          "minAnOS": "3.1.0",
+          "releaseNotes": {
+            "vi": "Tệp hệ thống nằm trong danh sách Lưu trữ của Tệp và giải thích trạng thái khi System Admin chọn mục chưa bật.",
+            "en": "System files appears in the Files sidebar and explains its status when a System Admin selects it before it is enabled."
+          }
+        },
+        {
           "version": "1.0.0",
           "sequence": 1795530976,
           "kind": "ui",
@@ -494,6 +508,20 @@
           "releaseNotes": {
             "vi": "Trong Desktop, tab thư mục của Tệp nằm cùng hàng với tên và các nút của cửa sổ, dành thêm chỗ cho danh sách tệp.",
             "en": "In the Desktop, Files tabs share the title bar with the app name and window controls, leaving more room for files."
+          }
+        },
+        {
+          "version": "2.3.2",
+          "sequence": 1795979101,
+          "kind": "ui",
+          "channel": "stable",
+          "file": "files-ui-2.3.2.anospkg",
+          "size": 443904,
+          "sha256": "d851982ed4f15dde7e0a7b7e15a1dc7d223bc04700b05ad32c4fbd260af6eb84",
+          "minAnOS": "3.1.0",
+          "releaseNotes": {
+            "vi": "Tệp hệ thống nằm trong danh sách Lưu trữ của Tệp và giải thích trạng thái khi System Admin chọn mục chưa bật.",
+            "en": "System files appears in the Files sidebar and explains its status when a System Admin selects it before it is enabled."
           }
         }
       ]
