@@ -1,9 +1,9 @@
 {
   "formatVersion": 1,
   "catalogId": "anos.official",
-  "sequence": 57,
-  "generatedAt": "2026-11-29T19:06:00Z",
-  "expiresAt": "2026-12-29T19:06:00Z",
+  "sequence": 58,
+  "generatedAt": "2026-11-29T19:11:04Z",
+  "expiresAt": "2026-12-29T19:11:04Z",
   "publishers": [
     {
       "keyId": "82b6e931e888fc41",
@@ -845,6 +845,20 @@
           "releaseNotes": {
             "vi": "Cài đặt Giao diện dùng thanh trượt có giá trị px cho khoảng cách và độ bo góc. Căn nội dung và chỉ báo trên Dock có thể chọn trực tiếp bằng nút. Desktop cho phép chọn màn hình sau khi đăng nhập, tải lại hoặc mở khóa. Chế độ Tập trung có thêm lựa chọn khi không còn cửa sổ hiển thị.",
             "en": "Appearance settings use sliders with pixel values for spacing and corner radius. Dock alignment and running indicators can be selected directly with buttons. Choose which screen Desktop opens after sign-in, reload or unlock. Focus mode also lets you choose what to show when there are no visible windows."
+          }
+        },
+        {
+          "version": "3.1.1",
+          "sequence": 1795979396,
+          "kind": "ui",
+          "channel": "stable",
+          "file": "settings-ui-3.1.1.anospkg",
+          "size": 614400,
+          "sha256": "71bce426188836d7b9cba66d8384c2ae68668fed270ba268b00851663f8b1c39",
+          "minAnOS": "3.2.0",
+          "releaseNotes": {
+            "vi": "Giao diện Desktop hiển thị mặc định 2 px cho khoảng cách cửa sổ và Dock, cùng độ bo góc Dock 8 px.",
+            "en": "Desktop Appearance shows defaults of 2 px for window and Dock spacing and 8 px for Dock corner rounding."
           }
         }
       ]
