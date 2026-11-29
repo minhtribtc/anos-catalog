@@ -1,9 +1,9 @@
 {
   "formatVersion": 1,
   "catalogId": "anos.official",
-  "sequence": 52,
-  "generatedAt": "2026-11-29T18:12:34Z",
-  "expiresAt": "2026-12-29T18:12:34Z",
+  "sequence": 53,
+  "generatedAt": "2026-11-29T18:16:09Z",
+  "expiresAt": "2026-12-29T18:16:09Z",
   "publishers": [
     {
       "keyId": "82b6e931e888fc41",
@@ -371,6 +371,20 @@
           }
         },
         {
+          "version": "2.3.1",
+          "sequence": 1795976090,
+          "kind": "backend",
+          "channel": "stable",
+          "file": "files-backend-2.3.1.anospkg",
+          "size": 9784320,
+          "sha256": "cf9ddb82dca64ce24521c065ca8e3ea3c596dac2102204ecf687f52d845bf94d",
+          "minAnOS": "3.1.0",
+          "releaseNotes": {
+            "vi": "Trong Desktop, tab thư mục của Tệp nằm cùng hàng với tên và các nút của cửa sổ, dành thêm chỗ cho danh sách tệp.",
+            "en": "In the Desktop, Files tabs share the title bar with the app name and window controls, leaving more room for files."
+          }
+        },
+        {
           "version": "1.0.0",
           "sequence": 1795530976,
           "kind": "ui",
@@ -466,6 +480,20 @@
           "releaseNotes": {
             "vi": "Tệp hệ thống cho phép System Admin xác thực lại và quản lý tệp của máy chủ từ một địa chỉ HTTPS quản trị riêng.",
             "en": "System Files lets System Admins reauthenticate to manage host files from a separate administration HTTPS address."
+          }
+        },
+        {
+          "version": "2.3.1",
+          "sequence": 1795976090,
+          "kind": "ui",
+          "channel": "stable",
+          "file": "files-ui-2.3.1.anospkg",
+          "size": 443392,
+          "sha256": "8d0134f407ecb0c28e1d2685f048839a448ad5a00544827bf2ccd924b87239ac",
+          "minAnOS": "3.1.0",
+          "releaseNotes": {
+            "vi": "Trong Desktop, tab thư mục của Tệp nằm cùng hàng với tên và các nút của cửa sổ, dành thêm chỗ cho danh sách tệp.",
+            "en": "In the Desktop, Files tabs share the title bar with the app name and window controls, leaving more room for files."
           }
         }
       ]
