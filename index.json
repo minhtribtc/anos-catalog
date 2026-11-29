@@ -1,9 +1,9 @@
 {
   "formatVersion": 1,
   "catalogId": "anos.official",
-  "sequence": 55,
-  "generatedAt": "2026-11-29T18:28:48Z",
-  "expiresAt": "2026-12-29T18:28:48Z",
+  "sequence": 56,
+  "generatedAt": "2026-11-29T19:03:37Z",
+  "expiresAt": "2026-12-29T19:03:37Z",
   "publishers": [
     {
       "keyId": "82b6e931e888fc41",
@@ -1131,6 +1131,20 @@
           "releaseNotes": {
             "vi": "Chọn Desktop hoặc Launchpad sau khi đăng nhập, khi chế độ Tập trung hết cửa sổ hiển thị và sau khi tải lại hoặc mở khóa.",
             "en": "Choose Desktop or Launchpad after sign-in, when the last visible window leaves Focus mode, and after reloading or unlocking."
+          }
+        },
+        {
+          "version": "3.3.1",
+          "sequence": 1795979003,
+          "kind": "ui",
+          "channel": "stable",
+          "file": "desktop-ui-3.3.1.anospkg",
+          "size": 646144,
+          "sha256": "117b57b8e4dd4519e09ef68e14f639972fbd8313fb5f05c99b537ff858218a1b",
+          "minAnOS": "3.2.0",
+          "releaseNotes": {
+            "vi": "Cửa sổ và Dock dùng bo góc mặc định 8 px. Khoảng cách cửa sổ và khoảng cách Dock tới mép màn hình mặc định là 2 px.",
+            "en": "Windows and the Dock use an 8 px default corner radius. Window spacing and the Dock's distance from the screen edge default to 2 px."
           }
         }
       ]
