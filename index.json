@@ -1,9 +1,9 @@
 {
   "formatVersion": 1,
   "catalogId": "anos.official",
-  "sequence": 48,
-  "generatedAt": "2026-11-29T17:49:30Z",
-  "expiresAt": "2026-12-29T17:49:30Z",
+  "sequence": 49,
+  "generatedAt": "2026-11-29T17:50:54Z",
+  "expiresAt": "2026-12-29T17:50:54Z",
   "publishers": [
     {
       "keyId": "82b6e931e888fc41",
@@ -1019,6 +1019,20 @@
           "releaseNotes": {
             "vi": "Thanh Widget báo đúng khi chưa chọn tiện ích, giữ tiêu điểm bàn phím khi mở danh sách và báo khi đã đạt giới hạn lưu. Đồng hồ được tải cùng thanh Widget. Thanh Widget mặc định ở bên phải. Vị trí đã lưu theo tài khoản vẫn được giữ. Quản trị viên có thể thêm widget Thông tin hệ thống để xem mức dùng CPU, RAM, dung lượng ổ dữ liệu AnOS và tốc độ nhận/gửi của mạng.",
             "en": "The widget rail shows the correct empty state, keeps keyboard focus when opening the list and explains when the saved widget limit is reached. The clock loads with the widget rail. The widget rail defaults to the right and retains the position already saved for the account. System administrators can add a widget showing CPU and RAM usage, AnOS data disk space, and network receive and send rates."
+          }
+        },
+        {
+          "version": "3.2.0",
+          "sequence": 1795974635,
+          "kind": "ui",
+          "channel": "stable",
+          "file": "desktop-ui-3.2.0.anospkg",
+          "size": 581120,
+          "sha256": "68b08d6d1bce051eee58e575496cd8d03f7b9d2a6bf462727dba0361cf495e01",
+          "minAnOS": "3.1.0",
+          "releaseNotes": {
+            "vi": "Tệp hệ thống cho phép System Admin xác thực lại và quản lý tệp của máy chủ từ một địa chỉ HTTPS quản trị riêng.",
+            "en": "System Files lets System Admins reauthenticate to manage host files from a separate administration HTTPS address."
           }
         }
       ]
