@@ -1,9 +1,9 @@
 {
   "formatVersion": 1,
   "catalogId": "anos.official",
-  "sequence": 37,
-  "generatedAt": "2026-11-29T10:58:07Z",
-  "expiresAt": "2026-12-29T10:58:07Z",
+  "sequence": 38,
+  "generatedAt": "2026-11-29T10:59:22Z",
+  "expiresAt": "2026-12-29T10:59:22Z",
   "publishers": [
     {
       "keyId": "82b6e931e888fc41",
@@ -553,6 +553,20 @@
           "releaseNotes": {
             "vi": "Gói của app khai báo khả năng và vai trò nó dùng; cần AnOS 2.3 trở lên. Giao diện chung (màu, skin, font, icon, kiểu nút) giờ là gói UI kit riêng, tải lúc chạy từ `/ui-kit/v1/`: phát hành UI kit một lần là mọi app và Desktop đổi theo, không cần dựng lại app. Khi chưa có gói UI kit, AnOS dùng bản dự phòng đi kèm.",
             "en": "The app's packages declare the capabilities and roles it uses; it needs AnOS 2.3 or later. The shared look (colours, skins, fonts, icons, button styles) is now its own UI kit package, loaded at run time from `/ui-kit/v1/`: one UI kit release restyles every app and the Desktop without rebuilding them. Without a UI kit package AnOS uses the copy it ships with."
+          }
+        },
+        {
+          "version": "2.1.1",
+          "sequence": 1795949954,
+          "kind": "ui",
+          "channel": "stable",
+          "file": "notifications-ui-2.1.1.anospkg",
+          "size": 355328,
+          "sha256": "39fcb0878e232135451c7214ecb0320e421cdde33707c4452ddbfd79c71ad201",
+          "minAnOS": "2.4.0",
+          "releaseNotes": {
+            "vi": "Cập nhật hệ thống: bấm cài là thấy ngay từng bước (kiểm tra, tải với thanh tiến trình và số byte, kiểm gói, chờ giờ cài, cài, khởi động lại, xong hay lỗi); tải lại trang vẫn thấy tiến trình vì trạng thái lấy từ máy chủ. Mọi lần bị từ chối đều có mã lỗi và lời giải thích; Core ghi lại lần từ chối gần nhất và ghi audit cho cả lỗi kho phát hành. Xác thực lại hiện trong hộp thoại, rồi tự gửi lại yêu cầu. System Admin nhận thông báo khi có bản mới, khi bắt đầu, khi xong hay khi lỗi; Cài đặt hiện số việc cần xem cạnh Cập nhật hệ thống. Thêm chi tiết bản phát hành (kênh, kích thước, mã băm, trang phát hành). Core kiểm kho phát hành có giới hạn 45 giây và kiểm định kỳ cả khi cập nhật thủ công.",
+            "en": "System update: installing shows each step at once (check, download with a progress bar and bytes, verify, wait, install, restart, done or failed); a reload shows the same progress, read from the server. Every refusal has an error code and an explanation; Core keeps the last refusal and audits catalog failures too. Reauthentication opens a dialog and sends the request again. System Admins get notices when a release is available, starts, is installed or fails; Settings shows a count beside System update. Release details (channel, size, digest, release page). Core's catalog check has a 45-second limit and also runs periodically in manual mode."
           }
         }
       ]
