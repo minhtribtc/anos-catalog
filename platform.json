@@ -1,9 +1,9 @@
 {
   "formatVersion": 1,
   "catalogId": "anos.official",
-  "sequence": 4,
-  "generatedAt": "2026-11-29T10:50:26Z",
-  "expiresAt": "2026-12-29T10:50:26Z",
+  "sequence": 5,
+  "generatedAt": "2026-11-29T17:22:59Z",
+  "expiresAt": "2026-12-29T17:22:59Z",
   "releases": [
     {
       "version": "2.2.0",
@@ -42,6 +42,19 @@
       "releaseNotes": {
         "vi": "Cập nhật hệ thống: bấm cài là thấy từng bước (kiểm tra, tải có thanh tiến trình, kiểm gói, chờ giờ cài, cài, khởi động lại, xong hay lỗi) và tải lại trang vẫn thấy; mỗi lần bị từ chối có mã lỗi và lời giải thích; xác thực lại mở trong hộp thoại rồi tự gửi tiếp; System Admin nhận thông báo khi có bản mới, khi bắt đầu, khi xong hay lỗi. Desktop giờ là gói riêng (Desktop 2.0.0), cập nhật qua Kho ứng dụng; Desktop đi kèm nền tảng là bản dự phòng khi gói Desktop thiếu, hỏng hay không qua kiểm tra, nên bạn luôn đăng nhập được và quay về bản trước ở /store/. Cài đặt → Hệ thống có mục Desktop; cho phép hay đổi Desktop của bên thứ ba cần nhập lại mật khẩu (và mã hai bước nếu có). Kho ứng dụng cài được app của nhà phát hành bên thứ ba mà catalog chính thức đăng ký mà không cần cài khoá của họ: chỉ trong tiền tố App ID của họ, không bao giờ với quyền hệ thống; System Admin tắt được ở Cài đặt → Hệ thống → Nhà phát hành bên thứ ba (mặc định bật, có ghi nhật ký). System Admin chưa bật xác minh hai bước giờ tắt được chính sách bắt buộc hai bước bằng cách nhập lại mật khẩu; mọi System Admin nhận thông báo khẩn.",
         "en": "System update: installing shows each step (check, download with a progress bar, verify, wait for the window, install, restart, done or failed), and a reload shows the same progress; every refusal has an error code and an explanation; reauthentication opens a dialog and resends the request; System Admins get notices when a release is available, starts, is installed or fails. The Desktop is now its own package (Desktop 2.0.0), updated through the App Store; the Desktop that ships with the platform is the fallback when that package is missing, broken or fails its check, so you can always sign in and roll back at /store/. Settings → System has a Desktop section; allowing or changing a third-party Desktop asks for your password again (and the two-step code if you use one). The App Store installs apps of third-party publishers the official catalog registers without installing their keys: only inside their App ID prefix, never with system-level permissions; System Admins can turn this off in Settings → System → Third-party publishers (on by default, audited). A System Admin without two-step verification can now turn off the policy that requires it by confirming the password; every System Admin gets a critical notice."
+      }
+    },
+    {
+      "version": "3.0.0",
+      "channel": "stable",
+      "minFrom": "2.4.0",
+      "size": 12508820,
+      "sha256": "466c16af1a6850d0285732d29ae5d19afda9b13160296f52e638c1d0479fcee9",
+      "file": "anos_3.0.0_amd64.deb",
+      "publishedAt": "2026-11-29T17:22:59Z",
+      "releaseNotes": {
+        "vi": "- Desktop là màn hình chính duy nhất. Launchpad mở danh sách ứng dụng từ Dock. Chế độ Tập trung hoặc Cửa sổ áp dụng cho mọi cách mở ứng dụng. - Thanh Widget báo đúng khi chưa chọn tiện ích, giữ tiêu điểm bàn phím khi mở danh sách và báo khi đã đạt giới hạn lưu. Đồng hồ được tải cùng thanh Widget. - Thanh Widget mặc định ở bên phải. Vị trí đã lưu theo tài khoản vẫn được giữ. - Quản trị viên có thể thêm widget Thông tin hệ thống để xem mức dùng CPU, RAM, dung lượng ổ dữ liệu AnOS và tốc độ nhận/gửi của mạng.  English:  - Desktop is the only Home screen. Launchpad opens the app list from the Dock. Focus or Window mode applies wherever you open an app. - The widget rail shows the correct empty state, keeps keyboard focus when opening the list and explains when the saved widget limit is reached. The clock loads with the widget rail. - The widget rail defaults to the right and retains the position already saved for the account. - System administrators can add a widget showing CPU and RAM usage, AnOS data disk space, and network receive and send rates.",
+        "en": "- Desktop là màn hình chính duy nhất. Launchpad mở danh sách ứng dụng từ Dock. Chế độ Tập trung hoặc Cửa sổ áp dụng cho mọi cách mở ứng dụng. - Thanh Widget báo đúng khi chưa chọn tiện ích, giữ tiêu điểm bàn phím khi mở danh sách và báo khi đã đạt giới hạn lưu. Đồng hồ được tải cùng thanh Widget. - Thanh Widget mặc định ở bên phải. Vị trí đã lưu theo tài khoản vẫn được giữ. - Quản trị viên có thể thêm widget Thông tin hệ thống để xem mức dùng CPU, RAM, dung lượng ổ dữ liệu AnOS và tốc độ nhận/gửi của mạng.  English:  - Desktop is the only Home screen. Launchpad opens the app list from the Dock. Focus or Window mode applies wherever you open an app. - The widget rail shows the correct empty state, keeps keyboard focus when opening the list and explains when the saved widget limit is reached. The clock loads with the widget rail. - The widget rail defaults to the right and retains the position already saved for the account. - System administrators can add a widget showing CPU and RAM usage, AnOS data disk space, and network receive and send rates."
       }
     }
   ]
