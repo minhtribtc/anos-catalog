@@ -1,9 +1,9 @@
 {
   "formatVersion": 1,
   "catalogId": "anos.official",
-  "sequence": 3,
-  "generatedAt": "2026-11-29T19:44:27Z",
-  "expiresAt": "2026-12-29T19:44:27Z",
+  "sequence": 4,
+  "generatedAt": "2026-11-29T20:56:08Z",
+  "expiresAt": "2026-12-29T20:56:08Z",
   "releases": [
     {
       "version": "0.1.0",
@@ -182,6 +182,66 @@
           "file": "anos-shared-types-0.2.1.tgz",
           "size": 13960,
           "sha256": "63131a1c2b266b0014b88b82e6a826b08a8118254893fa0bb9417e562f43f8b1"
+        }
+      ]
+    },
+    {
+      "version": "0.3.0",
+      "channel": "beta",
+      "commit": "b2a12c1b4f6525bda47cae1c490b670820e00873",
+      "publishedAt": "2026-11-29T20:56:08Z",
+      "releaseNotes": {
+        "vi": "SDK AnOS 0.3.0 beta có client Rust cho Jobs và Model Gateway.",
+        "en": "AnOS SDK 0.3.0 beta adds Rust clients for Jobs and Model Gateway."
+      },
+      "files": [
+        {
+          "kind": "rust",
+          "name": "anos-app-sdk",
+          "version": "0.3.0",
+          "file": "anos-app-sdk-0.3.0.tar.gz",
+          "size": 27990,
+          "sha256": "923e99ddea9022b85f2d7db19e1911283949c93f669f8a6a8f23acd3360a0b96"
+        },
+        {
+          "kind": "npm",
+          "name": "@anos/sdk",
+          "version": "0.3.0",
+          "file": "anos-sdk-0.3.0.tgz",
+          "size": 32666,
+          "sha256": "292122fe3fa04123e9140f5196e636f9f8da14a36d00a18f0d2bfe11c76290f4"
+        },
+        {
+          "kind": "npm",
+          "name": "@anos/i18n",
+          "version": "0.3.0",
+          "file": "anos-i18n-0.3.0.tgz",
+          "size": 3155,
+          "sha256": "c47bdcd97a422a7bd67ae5e074ea0350de07cb73547a246daa7d3e944810aa50"
+        },
+        {
+          "kind": "npm",
+          "name": "@anos/design-system",
+          "version": "0.3.0",
+          "file": "anos-design-system-0.3.0.tgz",
+          "size": 769886,
+          "sha256": "1ee85e653c297d0b37c8a20a2c77c7d3e42d1a6412b97df39357dae2db8299c5"
+        },
+        {
+          "kind": "npm",
+          "name": "@anos/api-client",
+          "version": "0.3.0",
+          "file": "anos-api-client-0.3.0.tgz",
+          "size": 16342,
+          "sha256": "86b49130effb4fae6b4d41fe6c0171d83a6ff5d8aaa8789f01dc00ceb59e212a"
+        },
+        {
+          "kind": "npm",
+          "name": "@anos/shared-types",
+          "version": "0.3.0",
+          "file": "anos-shared-types-0.3.0.tgz",
+          "size": 13960,
+          "sha256": "9ddbbe9c17237e3ba8e495e4d573bfa52d6100730f45817620079043707f136a"
         }
       ]
     }
