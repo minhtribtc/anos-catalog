@@ -1,9 +1,9 @@
 {
   "formatVersion": 1,
   "catalogId": "anos.official",
-  "sequence": 58,
-  "generatedAt": "2026-11-29T19:11:04Z",
-  "expiresAt": "2026-12-29T19:11:04Z",
+  "sequence": 59,
+  "generatedAt": "2026-11-29T21:44:48Z",
+  "expiresAt": "2026-12-29T21:44:48Z",
   "publishers": [
     {
       "keyId": "82b6e931e888fc41",
@@ -399,6 +399,20 @@
           }
         },
         {
+          "version": "2.3.3",
+          "sequence": 1795988587,
+          "kind": "backend",
+          "channel": "stable",
+          "file": "files-backend-2.3.3.anospkg",
+          "size": 9773056,
+          "sha256": "dc26c240b3e59bde675e77025b6bb18da2e97b2e09a8ff35d0f939a744869abd",
+          "minAnOS": "3.3.0",
+          "releaseNotes": {
+            "vi": "Công cụ viết app có mẫu React và Vue, hỗ trợ đóng gói PDF.js và xuất kết quả kiểm gói dưới dạng JSON. Bộ SDK dùng chung bổ sung client theo ngữ cảnh phiên và API Rust cho thao tác lưu trữ. SDK Rust có client cho hàng đợi công việc và Model Gateway. App có thể theo dõi quyền xử lý công việc và đọc chính sách mô hình qua API có kiểu. Tệp cập nhật trạng thái Tệp hệ thống khi quản trị viên quay lại cửa sổ. Nếu đang tắt, mục này chỉ đường tới công tắc trong Cài đặt. System Admin mới chưa có tổ chức vẫn mở được mục Tệp hệ thống. Tệp hiển thị trạng thái chưa có thư mục cá nhân và Core không cấp dung lượng riêng khi mở ứng dụng.",
+            "en": "The author tools add React and Vue templates, PDF.js asset packaging and JSON package validation. The shared SDK adds a session-bound client and Rust APIs for storage operations. The Rust SDK adds clients for the job queue and Model Gateway. Apps can track the current job lease and read model policy through typed APIs. Files refreshes System Files when an administrator returns and points to the switch in Settings. A new System Admin without an organization can reach System Files, sees the no-home state, and receives no personal quota on opening Files."
+          }
+        },
+        {
           "version": "1.0.0",
           "sequence": 1795530976,
           "kind": "ui",
@@ -522,6 +536,20 @@
           "releaseNotes": {
             "vi": "Tệp hệ thống nằm trong danh sách Lưu trữ của Tệp và giải thích trạng thái khi System Admin chọn mục chưa bật.",
             "en": "System files appears in the Files sidebar and explains its status when a System Admin selects it before it is enabled."
+          }
+        },
+        {
+          "version": "2.3.3",
+          "sequence": 1795988587,
+          "kind": "ui",
+          "channel": "stable",
+          "file": "files-ui-2.3.3.anospkg",
+          "size": 445952,
+          "sha256": "f3e908ba20d1582f36868877445ecf69298f4f14c743588ff66e9375d36d29a7",
+          "minAnOS": "3.3.0",
+          "releaseNotes": {
+            "vi": "Công cụ viết app có mẫu React và Vue, hỗ trợ đóng gói PDF.js và xuất kết quả kiểm gói dưới dạng JSON. Bộ SDK dùng chung bổ sung client theo ngữ cảnh phiên và API Rust cho thao tác lưu trữ. SDK Rust có client cho hàng đợi công việc và Model Gateway. App có thể theo dõi quyền xử lý công việc và đọc chính sách mô hình qua API có kiểu. Tệp cập nhật trạng thái Tệp hệ thống khi quản trị viên quay lại cửa sổ. Nếu đang tắt, mục này chỉ đường tới công tắc trong Cài đặt. System Admin mới chưa có tổ chức vẫn mở được mục Tệp hệ thống. Tệp hiển thị trạng thái chưa có thư mục cá nhân và Core không cấp dung lượng riêng khi mở ứng dụng.",
+            "en": "The author tools add React and Vue templates, PDF.js asset packaging and JSON package validation. The shared SDK adds a session-bound client and Rust APIs for storage operations. The Rust SDK adds clients for the job queue and Model Gateway. Apps can track the current job lease and read model policy through typed APIs. Files refreshes System Files when an administrator returns and points to the switch in Settings. A new System Admin without an organization can reach System Files, sees the no-home state, and receives no personal quota on opening Files."
           }
         }
       ]
