@@ -1,0 +1,27 @@
+{
+  "formatVersion": 1,
+  "catalogId": "anos.official",
+  "sequence": 1,
+  "generatedAt": "2026-11-29T00:07:25Z",
+  "expiresAt": "2026-12-29T00:07:25Z",
+  "releases": [
+    {
+      "version": "2.3.0",
+      "channel": "stable",
+      "commit": "97b358cffd71c5c82ad9965b29152b6ca191aade",
+      "publishedAt": "2026-11-29T00:07:25Z",
+      "releaseNotes": {
+        "vi": "Công cụ anos 2.3.0 cho Linux x86-64 (binary tĩnh). Chưa có giấy phép: mọi quyền được bảo lưu.",
+        "en": "The anos tool 2.3.0 for Linux x86-64 (static binary). No licence yet: all rights reserved."
+      },
+      "files": [
+        {
+          "target": "linux-x86_64",
+          "file": "anos-2.3.0-linux-x86_64.tar.gz",
+          "size": 5047290,
+          "sha256": "cb2029a5cea90863a1a5b3c94eb8d3b4c966130b2656a264ca7b62e634b25308"
+        }
+      ]
+    }
+  ]
+}
