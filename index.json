@@ -1,9 +1,9 @@
 {
   "formatVersion": 1,
   "catalogId": "anos.official",
-  "sequence": 49,
-  "generatedAt": "2026-11-29T17:50:54Z",
-  "expiresAt": "2026-12-29T17:50:54Z",
+  "sequence": 50,
+  "generatedAt": "2026-11-29T17:54:09Z",
+  "expiresAt": "2026-12-29T17:54:09Z",
   "publishers": [
     {
       "keyId": "82b6e931e888fc41",
@@ -1033,6 +1033,20 @@
           "releaseNotes": {
             "vi": "Tệp hệ thống cho phép System Admin xác thực lại và quản lý tệp của máy chủ từ một địa chỉ HTTPS quản trị riêng.",
             "en": "System Files lets System Admins reauthenticate to manage host files from a separate administration HTTPS address."
+          }
+        },
+        {
+          "version": "3.2.1",
+          "sequence": 1795974834,
+          "kind": "ui",
+          "channel": "stable",
+          "file": "desktop-ui-3.2.1.anospkg",
+          "size": 635392,
+          "sha256": "2ce6cba2ed60055a13d268dc51566cfb64a409ecccd244691f6f1fd157850c86",
+          "minAnOS": "3.1.0",
+          "releaseNotes": {
+            "vi": "Khay thông báo trượt từ bên phải và hiển thị nội dung theo từng sự kiện. Khôi phục lọc theo trạng thái đọc, lọc theo ứng dụng và xem thêm.",
+            "en": "The notification drawer slides in from the right and shows each event's details. Read-state filters, app filters and pagination are restored."
           }
         }
       ]
