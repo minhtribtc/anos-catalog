@@ -1,9 +1,9 @@
 {
   "formatVersion": 1,
   "catalogId": "anos.official",
-  "sequence": 5,
-  "generatedAt": "2026-11-29T17:22:59Z",
-  "expiresAt": "2026-12-29T17:22:59Z",
+  "sequence": 6,
+  "generatedAt": "2026-11-29T17:51:53Z",
+  "expiresAt": "2026-12-29T17:51:53Z",
   "releases": [
     {
       "version": "2.2.0",
@@ -55,6 +55,19 @@
       "releaseNotes": {
         "vi": "- Desktop là màn hình chính duy nhất. Launchpad mở danh sách ứng dụng từ Dock. Chế độ Tập trung hoặc Cửa sổ áp dụng cho mọi cách mở ứng dụng. - Thanh Widget báo đúng khi chưa chọn tiện ích, giữ tiêu điểm bàn phím khi mở danh sách và báo khi đã đạt giới hạn lưu. Đồng hồ được tải cùng thanh Widget. - Thanh Widget mặc định ở bên phải. Vị trí đã lưu theo tài khoản vẫn được giữ. - Quản trị viên có thể thêm widget Thông tin hệ thống để xem mức dùng CPU, RAM, dung lượng ổ dữ liệu AnOS và tốc độ nhận/gửi của mạng.  English:  - Desktop is the only Home screen. Launchpad opens the app list from the Dock. Focus or Window mode applies wherever you open an app. - The widget rail shows the correct empty state, keeps keyboard focus when opening the list and explains when the saved widget limit is reached. The clock loads with the widget rail. - The widget rail defaults to the right and retains the position already saved for the account. - System administrators can add a widget showing CPU and RAM usage, AnOS data disk space, and network receive and send rates.",
         "en": "- Desktop là màn hình chính duy nhất. Launchpad mở danh sách ứng dụng từ Dock. Chế độ Tập trung hoặc Cửa sổ áp dụng cho mọi cách mở ứng dụng. - Thanh Widget báo đúng khi chưa chọn tiện ích, giữ tiêu điểm bàn phím khi mở danh sách và báo khi đã đạt giới hạn lưu. Đồng hồ được tải cùng thanh Widget. - Thanh Widget mặc định ở bên phải. Vị trí đã lưu theo tài khoản vẫn được giữ. - Quản trị viên có thể thêm widget Thông tin hệ thống để xem mức dùng CPU, RAM, dung lượng ổ dữ liệu AnOS và tốc độ nhận/gửi của mạng.  English:  - Desktop is the only Home screen. Launchpad opens the app list from the Dock. Focus or Window mode applies wherever you open an app. - The widget rail shows the correct empty state, keeps keyboard focus when opening the list and explains when the saved widget limit is reached. The clock loads with the widget rail. - The widget rail defaults to the right and retains the position already saved for the account. - System administrators can add a widget showing CPU and RAM usage, AnOS data disk space, and network receive and send rates."
+      }
+    },
+    {
+      "version": "3.1.0",
+      "channel": "stable",
+      "minFrom": "2.4.0",
+      "size": 12725324,
+      "sha256": "17fcff761f369ca8a4eadb2f16ed1a454e1911439c0318dcc739854902545d7a",
+      "file": "anos_3.1.0_amd64.deb",
+      "publishedAt": "2026-11-29T17:51:53Z",
+      "releaseNotes": {
+        "vi": "Tệp hệ thống cho phép System Admin xác thực lại và quản lý tệp của máy chủ từ một địa chỉ HTTPS quản trị riêng.",
+        "en": "System Files lets System Admins reauthenticate to manage host files from a separate administration HTTPS address."
       }
     }
   ]
