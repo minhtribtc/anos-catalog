@@ -1,9 +1,9 @@
 {
   "formatVersion": 1,
   "catalogId": "anos.official",
-  "sequence": 2,
-  "generatedAt": "2026-11-28T04:33:42Z",
-  "expiresAt": "2026-12-28T04:33:42Z",
+  "sequence": 3,
+  "generatedAt": "2026-11-29T00:08:35Z",
+  "expiresAt": "2026-12-29T00:08:35Z",
   "releases": [
     {
       "version": "2.2.0",
@@ -16,6 +16,19 @@
       "releaseNotes": {
         "vi": "Trình quản lý gói: quay lui hay cập nhật một app ngay sau vài lần cập nhật liền nhau không còn bị systemd từ chối khởi động (start-limit-hit) và kẹt thao tác. Cập nhật hệ thống ngay trong AnOS: Cài đặt có mục Cập nhật hệ thống để xem bản mới và ghi chú, cài ngay, hẹn giờ, tự động trong khung giờ, hoặc tải tệp cập nhật lên khi không có mạng. Trước khi cài, AnOS kiểm chữ ký và tạo bản sao lưu; bản mới không chạy được thì tự quay về bản cũ, kể cả cơ sở dữ liệu. Màn hình chính báo đếm ngược trước khi cài và giữ lại bản nháp đang soạn. Kho ứng dụng: thẻ Cập nhật có lối tới Cập nhật hệ thống.",
         "en": "Package manager: rolling back or updating an app right after a few quick updates is no longer refused by systemd (start-limit-hit), which left the operation stuck. System updates from inside AnOS: Settings has a System update panel to see the new release and its notes, install now, at a set time, automatically in a window, or from an uploaded file when offline. Before installing, AnOS checks the signature and takes a backup; a release that does not start is rolled back automatically, database included. The Desktop counts down before an install and keeps unsaved drafts. App Store: the Updates tab links to System update."
+      }
+    },
+    {
+      "version": "2.3.0",
+      "channel": "stable",
+      "minFrom": "2.2.0",
+      "size": 12340736,
+      "sha256": "a775a9adad4d155e89eb132fd7e81627916f832f69968ac4ed603f187c123d70",
+      "file": "anos_2.3.0_amd64.deb",
+      "publishedAt": "2026-11-29T00:08:35Z",
+      "releaseNotes": {
+        "vi": "Công cụ anos: lệnh mới anos catalog tool add, sign, verify cho danh sách tool.json ký bằng khoá catalog, liệt kê bản tải riêng của anos cho Linux x86-64. Rollback và gỡ app không còn treo ở trạng thái đang chạy: cài, cập nhật rồi rollback liền nhau không còn bị systemd chặn, và thao tác bị gián đoạn được chạy tiếp cho tới khi xong. Thao tác gói mà máy chủ cứ từ chối khôi phục được Core thử lại có giới hạn khi đang chạy; sau 8 lần, Core dừng thao tác (mã OPERATION_ABANDONED, có ghi audit) để có thể gỡ, cài lại hoặc rollback app. Khi Host Agent từ chối gói, thao tác và Kho ứng dụng hiện mã lỗi của agent (ví dụ UNTRUSTED_PACKAGE) cùng thông điệp. Đăng nhập, khởi tạo lần đầu, buộc đổi mật khẩu, mở khoá màn hình và đăng xuất giờ là các trang của Core (`/auth/login`, `/auth/setup`, `/auth/password`, `/auth/unlock`, `/auth/logout`), chạy cả khi không có JavaScript và ghi rõ địa chỉ đang đăng nhập. Desktop không còn màn hình đăng nhập riêng: trang nào chưa có phiên thì được chuyển tới trang đăng nhập rồi quay lại đúng chỗ cũ. Khoá màn hình vẫn giữ nguyên cửa sổ và dữ liệu chưa lưu; ô mật khẩu nằm trong trang của Core. Cài đặt có thêm mục \"Bắt đầu\": bước chọn mô hình AI sau khởi tạo, trước đây nằm trong màn hình khởi tạo của Desktop. Tài khoản có sẵn chỗ cho email, số điện thoại (kèm cờ đã xác minh) và liên kết tài khoản bên ngoài; chưa dùng tới cho tới khi có kênh gửi mã. Core cấp quyền cho app theo khả năng khai báo trong gói, không theo tên app. Khi cài app xin khả năng, System Admin duyệt; khả năng mức hệ thống và vai trò Desktop chỉ dành cho gói ký bằng khoá hệ thống. Desktop tìm Cài đặt, Kho ứng dụng và trung tâm thông báo theo vai trò của gói. Công cụ anos: anos new ngoài repo AnOS tải bộ SDK cho app (crate anos-app-sdk, gói npm @anos/*) từ catalog, kiểm chữ ký và SHA-256; lệnh mới anos sdk fetch, use, list. Giao diện chung (màu, skin, font, icon, kiểu nút) giờ là gói….",
+        "en": "The anos tool: new commands anos catalog tool add, sign and verify for tool.json, a list signed with the catalog key of the standalone Linux x86-64 downloads of anos. Rollback and uninstall no longer stay running: an install, update and rollback in quick succession are no longer refused by systemd, and an interrupted operation is resumed until it finishes. A package operation whose restore the host keeps refusing is retried a bounded number of times while Core runs; after 8 attempts Core stops it (code OPERATION_ABANDONED, audited) so the app can be uninstalled, reinstalled or rolled back. When the Host Agent refuses a package, the operation and the App Store show the agent's error code (for example UNTRUSTED_PACKAGE) and message. Sign-in, first-run setup, a forced password change, unlocking the screen and signing out are now Core's own pages (`/auth/login`, `/auth/setup`, `/auth/password`, `/auth/unlock`, `/auth/logout`). They work without JavaScript and show the address you are signing in to. The Desktop has no sign-in screen of its own any more: a page without a session goes to the sign-in page and comes back to where it was. Locking keeps the windows and unsaved work; the password field is in Core's page. Settings has a new \"Get started\" entry: the AI model step after setup, which used to be part of the Desktop's setup screen. Accounts have room for an e-mail address, a phone number (each with a verified flag) and linked outside accounts; none of it is used until a way to send codes exists. Core grants apps the capabilities their packages declare, not by app name. The System Admin approves what an app asks for when installing it; system-level capabilities and Desktop roles are only for packages signed by a system key. The Desktop finds Settings, the App Store and the notification center by the role of their package. The anos tool: outside an AnOS checkout, anos …."
       }
     }
   ]
