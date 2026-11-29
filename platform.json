@@ -1,9 +1,9 @@
 {
   "formatVersion": 1,
   "catalogId": "anos.official",
-  "sequence": 8,
-  "generatedAt": "2026-11-29T19:12:11Z",
-  "expiresAt": "2026-12-29T19:12:11Z",
+  "sequence": 9,
+  "generatedAt": "2026-11-29T21:41:52Z",
+  "expiresAt": "2026-12-29T21:41:52Z",
   "releases": [
     {
       "version": "2.2.0",
@@ -94,6 +94,19 @@
       "releaseNotes": {
         "vi": "Cửa sổ và Dock dùng bo góc mặc định 8 px. Khoảng cách cửa sổ và khoảng cách Dock tới mép màn hình mặc định là 2 px.",
         "en": "Windows and the Dock use an 8 px default corner radius. Window spacing and the Dock's distance from the screen edge default to 2 px."
+      }
+    },
+    {
+      "version": "3.3.0",
+      "channel": "stable",
+      "minFrom": "2.4.0",
+      "size": 12816120,
+      "sha256": "94aef4af2b4c35e65d66b2008347e5dd8129338829a458da648870df22463059",
+      "file": "anos_3.3.0_amd64.deb",
+      "publishedAt": "2026-11-29T21:41:52Z",
+      "releaseNotes": {
+        "vi": "Quản trị Tệp hệ thống từ LAN, sửa quyền thư mục cá nhân lần đầu và đọc tệp theo khoảng byte ở Host Agent.",
+        "en": "Manage System Files from LAN, correct first-run home permissions, and read byte ranges at the Host Agent."
       }
     }
   ]
