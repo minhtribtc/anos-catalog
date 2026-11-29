@@ -1,9 +1,9 @@
 {
   "formatVersion": 1,
   "catalogId": "anos.official",
-  "sequence": 43,
-  "generatedAt": "2026-11-29T16:32:01Z",
-  "expiresAt": "2026-12-29T16:32:01Z",
+  "sequence": 44,
+  "generatedAt": "2026-11-29T16:49:26Z",
+  "expiresAt": "2026-12-29T16:49:26Z",
   "publishers": [
     {
       "keyId": "82b6e931e888fc41",
@@ -677,6 +677,20 @@
           "releaseNotes": {
             "vi": "Desktop là màn hình chính duy nhất. Launchpad mở danh sách ứng dụng từ Dock. Chế độ Tập trung hoặc Cửa sổ áp dụng cho mọi cách mở ứng dụng.",
             "en": "Desktop is the only Home screen. Launchpad opens the app list from the Dock. Focus or Window mode applies wherever you open an app."
+          }
+        },
+        {
+          "version": "3.0.1",
+          "sequence": 1795970949,
+          "kind": "ui",
+          "channel": "stable",
+          "file": "settings-ui-3.0.1.anospkg",
+          "size": 610304,
+          "sha256": "c4c6d13c69f0d89ab4761c8338052f38c6cb379b7fa20034e883e16dc0717d9a",
+          "minAnOS": "2.4.0",
+          "releaseNotes": {
+            "vi": "Cài đặt Giao diện nhóm riêng các tùy chọn Dock, Launchpad và Desktop. Các tùy chỉnh ít dùng của Dock nằm trong mục Tùy chỉnh thêm.",
+            "en": "Appearance settings now group Dock, Launchpad and Desktop options separately. Less common Dock settings are under Advanced options."
           }
         }
       ]
