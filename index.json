@@ -1,9 +1,9 @@
 {
   "formatVersion": 1,
   "catalogId": "anos.official",
-  "sequence": 50,
-  "generatedAt": "2026-11-29T17:54:09Z",
-  "expiresAt": "2026-12-29T17:54:09Z",
+  "sequence": 51,
+  "generatedAt": "2026-11-29T17:55:28Z",
+  "expiresAt": "2026-12-29T17:55:28Z",
   "publishers": [
     {
       "keyId": "82b6e931e888fc41",
@@ -630,6 +630,20 @@
           "releaseNotes": {
             "vi": "Cập nhật hệ thống: bấm cài là thấy ngay từng bước (kiểm tra, tải với thanh tiến trình và số byte, kiểm gói, chờ giờ cài, cài, khởi động lại, xong hay lỗi); tải lại trang vẫn thấy tiến trình vì trạng thái lấy từ máy chủ. Mọi lần bị từ chối đều có mã lỗi và lời giải thích; Core ghi lại lần từ chối gần nhất và ghi audit cho cả lỗi kho phát hành. Xác thực lại hiện trong hộp thoại, rồi tự gửi lại yêu cầu. System Admin nhận thông báo khi có bản mới, khi bắt đầu, khi xong hay khi lỗi; Cài đặt hiện số việc cần xem cạnh Cập nhật hệ thống. Thêm chi tiết bản phát hành (kênh, kích thước, mã băm, trang phát hành). Core kiểm kho phát hành có giới hạn 45 giây và kiểm định kỳ cả khi cập nhật thủ công.",
             "en": "System update: installing shows each step at once (check, download with a progress bar and bytes, verify, wait, install, restart, done or failed); a reload shows the same progress, read from the server. Every refusal has an error code and an explanation; Core keeps the last refusal and audits catalog failures too. Reauthentication opens a dialog and sends the request again. System Admins get notices when a release is available, starts, is installed or fails; Settings shows a count beside System update. Release details (channel, size, digest, release page). Core's catalog check has a 45-second limit and also runs periodically in manual mode."
+          }
+        },
+        {
+          "version": "2.1.2",
+          "sequence": 1795974921,
+          "kind": "ui",
+          "channel": "stable",
+          "file": "notifications-ui-2.1.2.anospkg",
+          "size": 355840,
+          "sha256": "b1afbf1963fbbfe169a5a8d45e40f96b816371867d44b7a009b3cb6235336142",
+          "minAnOS": "2.4.0",
+          "releaseNotes": {
+            "vi": "Khay thông báo trượt từ bên phải và hiển thị nội dung theo từng sự kiện. Khôi phục lọc theo trạng thái đọc, lọc theo ứng dụng và xem thêm.",
+            "en": "The notification drawer slides in from the right and shows each event's details. Read-state filters, app filters and pagination are restored."
           }
         }
       ]
