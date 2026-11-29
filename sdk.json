@@ -1,9 +1,9 @@
 {
   "formatVersion": 1,
   "catalogId": "anos.official",
-  "sequence": 2,
-  "generatedAt": "2026-11-29T19:30:58Z",
-  "expiresAt": "2026-12-29T19:30:58Z",
+  "sequence": 3,
+  "generatedAt": "2026-11-29T19:44:27Z",
+  "expiresAt": "2026-12-29T19:44:27Z",
   "releases": [
     {
       "version": "0.1.0",
@@ -122,6 +122,66 @@
           "file": "anos-shared-types-0.2.0.tgz",
           "size": 12933,
           "sha256": "f2bd2a8f2839b95f15b0ab229b0547d79c8d27c2a60e3f8eaef3b6c44da60b41"
+        }
+      ]
+    },
+    {
+      "version": "0.2.1",
+      "channel": "stable",
+      "commit": "a692fe9e3a9dbc6239c604cd55244ac6ddf687f8",
+      "publishedAt": "2026-11-29T19:44:27Z",
+      "releaseNotes": {
+        "vi": "SDK AnOS 0.2.1 stable. Điều khoản D-96 kèm từng gói cho phép phân phối app có nhúng SDK.",
+        "en": "AnOS SDK 0.2.1 stable. Terms shipped with every tarball clarify permission to distribute apps incorporating the SDK."
+      },
+      "files": [
+        {
+          "kind": "rust",
+          "name": "anos-app-sdk",
+          "version": "0.2.1",
+          "file": "anos-app-sdk-0.2.1.tar.gz",
+          "size": 23628,
+          "sha256": "bdcb17182b484fa02031ff283a36e497042a6ef53716ee377b1a74a01ae6e458"
+        },
+        {
+          "kind": "npm",
+          "name": "@anos/sdk",
+          "version": "0.2.1",
+          "file": "anos-sdk-0.2.1.tgz",
+          "size": 32668,
+          "sha256": "3f92beb0e2c99757c8444c982809868460cdc501d9fcdd00024b8556b347e0aa"
+        },
+        {
+          "kind": "npm",
+          "name": "@anos/i18n",
+          "version": "0.2.1",
+          "file": "anos-i18n-0.2.1.tgz",
+          "size": 3156,
+          "sha256": "6085fa2f39f776176951d33a491cd3253ece544fb663806c32ace510918f49fc"
+        },
+        {
+          "kind": "npm",
+          "name": "@anos/design-system",
+          "version": "0.2.1",
+          "file": "anos-design-system-0.2.1.tgz",
+          "size": 769886,
+          "sha256": "664dff2258ed3d3f2935b02ef2ff3b7ba15e3fb04bde1590c8ad1de3826eb220"
+        },
+        {
+          "kind": "npm",
+          "name": "@anos/api-client",
+          "version": "0.2.1",
+          "file": "anos-api-client-0.2.1.tgz",
+          "size": 16342,
+          "sha256": "3818598d404fe95f18151192cc154444ec8912b1bbba4bfafdbb678d02febea9"
+        },
+        {
+          "kind": "npm",
+          "name": "@anos/shared-types",
+          "version": "0.2.1",
+          "file": "anos-shared-types-0.2.1.tgz",
+          "size": 13960,
+          "sha256": "63131a1c2b266b0014b88b82e6a826b08a8118254893fa0bb9417e562f43f8b1"
         }
       ]
     }
