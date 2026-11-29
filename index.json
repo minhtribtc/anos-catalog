@@ -1,9 +1,9 @@
 {
   "formatVersion": 1,
   "catalogId": "anos.official",
-  "sequence": 44,
-  "generatedAt": "2026-11-29T16:49:26Z",
-  "expiresAt": "2026-12-29T16:49:26Z",
+  "sequence": 45,
+  "generatedAt": "2026-11-29T17:05:18Z",
+  "expiresAt": "2026-12-29T17:05:18Z",
   "publishers": [
     {
       "keyId": "82b6e931e888fc41",
@@ -343,6 +343,20 @@
           }
         },
         {
+          "version": "2.2.0",
+          "sequence": 1795971820,
+          "kind": "backend",
+          "channel": "stable",
+          "file": "files-backend-2.2.0.anospkg",
+          "size": 9783296,
+          "sha256": "2d7e98818b09c8b6396af2798dde304847baf842c41fd31296af4e2ba70dcba7",
+          "minAnOS": "2.4.0",
+          "releaseNotes": {
+            "vi": "Files có giao diện duyệt thư mục mới với các tab, lịch sử riêng từng tab và trạng thái chọn rõ ràng. Tải lên theo đúng thư mục đã chọn, xử lý riêng từng lượt trùng tên và kiểm tra tệp trước khi tải tiếp. Sửa thao tác chia sẻ, sao chép thư mục lớn, mở thư mục ghim từ Desktop và làm mới danh sách khi khôi phục từ thùng rác.",
+            "en": "Uploads keep their chosen folder, handle name conflicts per batch, and verify the file before resuming. Files has a new browser layout, folder tabs with separate histories, and clearer selection states. Fix sharing, large-folder copies, pinned folders opened from the Desktop, and refreshing the file list during trash recovery."
+          }
+        },
+        {
           "version": "1.0.0",
           "sequence": 1795530976,
           "kind": "ui",
@@ -410,6 +424,20 @@
           "releaseNotes": {
             "vi": "Dựng lại với thư viện nền tảng mới (Host Agent kiểm khoá nhà phát hành do catalog đăng ký); không đổi tính năng.",
             "en": "Rebuilt with updated platform libraries (the Host Agent checks publisher keys the catalog registers); no feature change."
+          }
+        },
+        {
+          "version": "2.2.0",
+          "sequence": 1795971820,
+          "kind": "ui",
+          "channel": "stable",
+          "file": "files-ui-2.2.0.anospkg",
+          "size": 440320,
+          "sha256": "ce96b00e61d5cb2e22999460b09a5e4f3101e8758fa00c615cc89c1753b99cbf",
+          "minAnOS": "2.4.0",
+          "releaseNotes": {
+            "vi": "Files có giao diện duyệt thư mục mới với các tab, lịch sử riêng từng tab và trạng thái chọn rõ ràng. Tải lên theo đúng thư mục đã chọn, xử lý riêng từng lượt trùng tên và kiểm tra tệp trước khi tải tiếp. Sửa thao tác chia sẻ, sao chép thư mục lớn, mở thư mục ghim từ Desktop và làm mới danh sách khi khôi phục từ thùng rác.",
+            "en": "Uploads keep their chosen folder, handle name conflicts per batch, and verify the file before resuming. Files has a new browser layout, folder tabs with separate histories, and clearer selection states. Fix sharing, large-folder copies, pinned folders opened from the Desktop, and refreshing the file list during trash recovery."
           }
         }
       ]
