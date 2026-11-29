@@ -1,9 +1,9 @@
 {
   "formatVersion": 1,
   "catalogId": "anos.official",
-  "sequence": 54,
-  "generatedAt": "2026-11-29T18:27:37Z",
-  "expiresAt": "2026-12-29T18:27:37Z",
+  "sequence": 55,
+  "generatedAt": "2026-11-29T18:28:48Z",
+  "expiresAt": "2026-12-29T18:28:48Z",
   "publishers": [
     {
       "keyId": "82b6e931e888fc41",
@@ -803,6 +803,20 @@
           "releaseNotes": {
             "vi": "Thanh Widget báo đúng khi chưa chọn tiện ích, giữ tiêu điểm bàn phím khi mở danh sách và báo khi đã đạt giới hạn lưu. Đồng hồ được tải cùng thanh Widget. Thanh Widget mặc định ở bên phải. Vị trí đã lưu theo tài khoản vẫn được giữ. Quản trị viên có thể thêm widget Thông tin hệ thống để xem mức dùng CPU, RAM, dung lượng ổ dữ liệu AnOS và tốc độ nhận/gửi của mạng.",
             "en": "The widget rail shows the correct empty state, keeps keyboard focus when opening the list and explains when the saved widget limit is reached. The clock loads with the widget rail. The widget rail defaults to the right and retains the position already saved for the account. System administrators can add a widget showing CPU and RAM usage, AnOS data disk space, and network receive and send rates."
+          }
+        },
+        {
+          "version": "3.1.0",
+          "sequence": 1795976919,
+          "kind": "ui",
+          "channel": "stable",
+          "file": "settings-ui-3.1.0.anospkg",
+          "size": 614400,
+          "sha256": "139b44a3f24c54fad18b71efe06530f0194c1e5a67e8539092dd42e49c3a52c0",
+          "minAnOS": "3.2.0",
+          "releaseNotes": {
+            "vi": "Cài đặt Giao diện dùng thanh trượt có giá trị px cho khoảng cách và độ bo góc. Căn nội dung và chỉ báo trên Dock có thể chọn trực tiếp bằng nút. Desktop cho phép chọn màn hình sau khi đăng nhập, tải lại hoặc mở khóa. Chế độ Tập trung có thêm lựa chọn khi không còn cửa sổ hiển thị.",
+            "en": "Appearance settings use sliders with pixel values for spacing and corner radius. Dock alignment and running indicators can be selected directly with buttons. Choose which screen Desktop opens after sign-in, reload or unlock. Focus mode also lets you choose what to show when there are no visible windows."
           }
         }
       ]
