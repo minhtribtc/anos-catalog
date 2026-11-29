@@ -1,9 +1,9 @@
 {
   "formatVersion": 1,
   "catalogId": "anos.official",
-  "sequence": 59,
-  "generatedAt": "2026-11-29T21:44:48Z",
-  "expiresAt": "2026-12-29T21:44:48Z",
+  "sequence": 60,
+  "generatedAt": "2026-11-29T21:47:44Z",
+  "expiresAt": "2026-12-29T21:47:44Z",
   "publishers": [
     {
       "keyId": "82b6e931e888fc41",
@@ -887,6 +887,20 @@
           "releaseNotes": {
             "vi": "Giao diện Desktop hiển thị mặc định 2 px cho khoảng cách cửa sổ và Dock, cùng độ bo góc Dock 8 px.",
             "en": "Desktop Appearance shows defaults of 2 px for window and Dock spacing and 8 px for Dock corner rounding."
+          }
+        },
+        {
+          "version": "3.2.0",
+          "sequence": 1795988854,
+          "kind": "ui",
+          "channel": "stable",
+          "file": "settings-ui-3.2.0.anospkg",
+          "size": 629248,
+          "sha256": "930c203af0d94787fceae55aa7e85e1c63849af6c1fc44e224fdb3a1a11c9e64",
+          "minAnOS": "3.3.0",
+          "releaseNotes": {
+            "vi": "Công cụ viết app có mẫu React và Vue, hỗ trợ đóng gói PDF.js và xuất kết quả kiểm gói dưới dạng JSON. Bộ SDK dùng chung bổ sung client theo ngữ cảnh phiên và API Rust cho thao tác lưu trữ. SDK Rust có client cho hàng đợi công việc và Model Gateway. App có thể theo dõi quyền xử lý công việc và đọc chính sách mô hình qua API có kiểu. Phần Bắt đầu trong Cài đặt hướng dẫn dùng AnOS cá nhân hoặc theo tổ chức và mở ứng dụng đầu tiên từ các app phiên hiện tại được phép sử dụng. Cài đặt có thể bật Tệp hệ thống qua IP LAN. AnOS tự tạo chứng chỉ cho cổng quản trị HTTPS riêng và hiện dấu vân tay để chủ máy xác minh trên máy khách.",
+            "en": "The author tools add React and Vue templates, PDF.js asset packaging and JSON package validation. The shared SDK adds a session-bound client and Rust APIs for storage operations. The Rust SDK adds clients for the job queue and Model Gateway. Apps can track the current job lease and read model policy through typed APIs. Get started in Settings guides personal and organization setup and offers shortcuts to the apps available in the current session. Settings can turn on System Files access through a LAN IP. AnOS provisions TLS for the dedicated administration port and shows the CA fingerprint for client verification."
           }
         }
       ]
