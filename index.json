@@ -1,9 +1,9 @@
 {
   "formatVersion": 1,
   "catalogId": "anos.official",
-  "sequence": 36,
-  "generatedAt": "2026-11-29T10:56:10Z",
-  "expiresAt": "2026-12-29T10:56:10Z",
+  "sequence": 37,
+  "generatedAt": "2026-11-29T10:58:07Z",
+  "expiresAt": "2026-12-29T10:58:07Z",
   "publishers": [
     {
       "keyId": "82b6e931e888fc41",
@@ -322,6 +322,20 @@
           }
         },
         {
+          "version": "2.1.1",
+          "sequence": 1795949834,
+          "kind": "backend",
+          "channel": "stable",
+          "file": "files-backend-2.1.1.anospkg",
+          "size": 9800704,
+          "sha256": "eba82436a9ca2fe2a2f47f13225cc5f0f18105ca762476ace1b331e0cdc40fee",
+          "minAnOS": "2.4.0",
+          "releaseNotes": {
+            "vi": "Dựng lại với thư viện nền tảng mới (Host Agent kiểm khoá nhà phát hành do catalog đăng ký); không đổi tính năng.",
+            "en": "Rebuilt with updated platform libraries (the Host Agent checks publisher keys the catalog registers); no feature change."
+          }
+        },
+        {
           "version": "1.0.0",
           "sequence": 1795530976,
           "kind": "ui",
@@ -375,6 +389,20 @@
           "releaseNotes": {
             "vi": "Cập nhật danh sách phụ thuộc Rust dùng chung (Cargo.lock); không đổi tính năng. Gói của app khai báo khả năng và vai trò nó dùng; cần AnOS 2.3 trở lên. Giao diện chung (màu, skin, font, icon, kiểu nút) giờ là gói UI kit riêng, tải lúc chạy từ `/ui-kit/v1/`: phát hành UI kit một lần là mọi app và Desktop đổi theo, không cần dựng lại app. Khi chưa có gói UI kit, AnOS dùng bản dự phòng đi kèm.",
             "en": "Updated the shared Rust dependency lock (Cargo.lock); no feature changes. The app's packages declare the capabilities and roles it uses; it needs AnOS 2.3 or later. The shared look (colours, skins, fonts, icons, button styles) is now its own UI kit package, loaded at run time from `/ui-kit/v1/`: one UI kit release restyles every app and the Desktop without rebuilding them. Without a UI kit package AnOS uses the copy it ships with."
+          }
+        },
+        {
+          "version": "2.1.1",
+          "sequence": 1795949834,
+          "kind": "ui",
+          "channel": "stable",
+          "file": "files-ui-2.1.1.anospkg",
+          "size": 429056,
+          "sha256": "d490814f181dc8a5fe3142f910bed1a3b671520f67331268c64999a28915c586",
+          "minAnOS": "2.4.0",
+          "releaseNotes": {
+            "vi": "Dựng lại với thư viện nền tảng mới (Host Agent kiểm khoá nhà phát hành do catalog đăng ký); không đổi tính năng.",
+            "en": "Rebuilt with updated platform libraries (the Host Agent checks publisher keys the catalog registers); no feature change."
           }
         }
       ]
