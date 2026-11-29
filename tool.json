@@ -1,9 +1,9 @@
 {
   "formatVersion": 1,
   "catalogId": "anos.official",
-  "sequence": 3,
-  "generatedAt": "2026-11-29T19:31:52Z",
-  "expiresAt": "2026-12-29T19:31:52Z",
+  "sequence": 4,
+  "generatedAt": "2026-11-29T21:46:21Z",
+  "expiresAt": "2026-12-29T21:46:21Z",
   "releases": [
     {
       "version": "2.3.0",
@@ -56,6 +56,24 @@
           "file": "anos-3.2.1-sdk.1-linux-x86_64.tar.gz",
           "size": 5076359,
           "sha256": "3368271f2ab1a607658b9e15fdd239d32f3f045c3e0ce01dfc0efcc55838a296"
+        }
+      ]
+    },
+    {
+      "version": "3.3.0",
+      "channel": "stable",
+      "commit": "dd57fab284fb090ed06c4927ffa11037ce76b709",
+      "publishedAt": "2026-11-29T21:46:21Z",
+      "releaseNotes": {
+        "vi": "Mẫu plain và SDK dùng UI kit của AnOS. Công cụ được phân phối theo D-96. Mọi quyền được bảo lưu.",
+        "en": "Plain and SDK templates use the AnOS UI kit. The tool is distributed under D-96. All rights reserved."
+      },
+      "files": [
+        {
+          "target": "linux-x86_64",
+          "file": "anos-3.3.0-linux-x86_64.tar.gz",
+          "size": 5076424,
+          "sha256": "b3a9fe652c77935155a59d05d150903be6cf3c1ff73427a1eabce87fcf879268"
         }
       ]
     }

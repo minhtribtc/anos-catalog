@@ -1,0 +1,13 @@
+{
+  "formatVersion": 1,
+  "version": "3.3.0",
+  "commit": "dd57fab284fb090ed06c4927ffa11037ce76b709",
+  "files": [
+    {
+      "target": "linux-x86_64",
+      "file": "anos-3.3.0-linux-x86_64.tar.gz",
+      "size": 5076424,
+      "sha256": "b3a9fe652c77935155a59d05d150903be6cf3c1ff73427a1eabce87fcf879268"
+    }
+  ]
+}
