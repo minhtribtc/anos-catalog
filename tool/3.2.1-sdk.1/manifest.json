@@ -1,0 +1,13 @@
+{
+  "formatVersion": 1,
+  "version": "3.2.1-sdk.1",
+  "commit": "f52bc08b9ad22ec9dddbc1598d4fa0711416b6c3",
+  "files": [
+    {
+      "target": "linux-x86_64",
+      "file": "anos-3.2.1-sdk.1-linux-x86_64.tar.gz",
+      "size": 5076359,
+      "sha256": "3368271f2ab1a607658b9e15fdd239d32f3f045c3e0ce01dfc0efcc55838a296"
+    }
+  ]
+}

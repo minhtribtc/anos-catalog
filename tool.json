@@ -1,9 +1,9 @@
 {
   "formatVersion": 1,
   "catalogId": "anos.official",
-  "sequence": 2,
-  "generatedAt": "2026-11-29T11:04:06Z",
-  "expiresAt": "2026-12-29T11:04:06Z",
+  "sequence": 3,
+  "generatedAt": "2026-11-29T19:31:52Z",
+  "expiresAt": "2026-12-29T19:31:52Z",
   "releases": [
     {
       "version": "2.3.0",
@@ -38,6 +38,24 @@
           "file": "anos-2.4.0-linux-x86_64.tar.gz",
           "size": 5063036,
           "sha256": "42ddce359c262b81e794ac13e56ca3537694d24fb364fe206476a2bf7508b0df"
+        }
+      ]
+    },
+    {
+      "version": "3.2.1-sdk.1",
+      "channel": "beta",
+      "commit": "f52bc08b9ad22ec9dddbc1598d4fa0711416b6c3",
+      "publishedAt": "2026-11-29T19:31:52Z",
+      "releaseNotes": {
+        "vi": "Công cụ thử cho SDK 0.2.0 với mẫu React, Vue và validate JSON.",
+        "en": "Preview author CLI for SDK 0.2.0 with React and Vue scaffolds and JSON validation."
+      },
+      "files": [
+        {
+          "target": "linux-x86_64",
+          "file": "anos-3.2.1-sdk.1-linux-x86_64.tar.gz",
+          "size": 5076359,
+          "sha256": "3368271f2ab1a607658b9e15fdd239d32f3f045c3e0ce01dfc0efcc55838a296"
         }
       ]
     }
