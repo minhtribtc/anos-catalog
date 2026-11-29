@@ -1,0 +1,55 @@
+{
+  "formatVersion": 1,
+  "version": "0.1.0",
+  "commit": "97b358cffd71c5c82ad9965b29152b6ca191aade",
+  "files": [
+    {
+      "kind": "rust",
+      "name": "anos-app-sdk",
+      "version": "0.1.0",
+      "file": "anos-app-sdk-0.1.0.tar.gz",
+      "size": 19449,
+      "sha256": "d7ea4b38aabf87b8622756addb5b79e7bf234e59c30caac664f4f446fbc2e2c2"
+    },
+    {
+      "kind": "npm",
+      "name": "@anos/sdk",
+      "version": "0.1.0",
+      "file": "anos-sdk-0.1.0.tgz",
+      "size": 31735,
+      "sha256": "0ad4da88471371993f8c06f28c57ae4cc660a6a8fda1721c36a1756c750721ae"
+    },
+    {
+      "kind": "npm",
+      "name": "@anos/i18n",
+      "version": "0.1.0",
+      "file": "anos-i18n-0.1.0.tgz",
+      "size": 2151,
+      "sha256": "e884faa7e4de007999000cdb0e2d6e3d9ca2ca0c1e4c1061611154a15b875537"
+    },
+    {
+      "kind": "npm",
+      "name": "@anos/design-system",
+      "version": "0.1.0",
+      "file": "anos-design-system-0.1.0.tgz",
+      "size": 768732,
+      "sha256": "5ebfd3fc6c1593c640f7110b5f6a10c92b6fcd3faef664c3bba9f8d2a6721b4f"
+    },
+    {
+      "kind": "npm",
+      "name": "@anos/api-client",
+      "version": "0.1.0",
+      "file": "anos-api-client-0.1.0.tgz",
+      "size": 12450,
+      "sha256": "26f025454cb9173e7ff50b216ef7c4d439fcc9ca5e4a9abddf019244751874a4"
+    },
+    {
+      "kind": "npm",
+      "name": "@anos/shared-types",
+      "version": "0.1.0",
+      "file": "anos-shared-types-0.1.0.tgz",
+      "size": 12933,
+      "sha256": "3b528f1c9128c7c40accf655f00333ea8e8dff351b0e2adb91a7e4daf471cb61"
+    }
+  ]
+}
