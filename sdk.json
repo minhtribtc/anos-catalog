@@ -1,9 +1,9 @@
 {
   "formatVersion": 1,
   "catalogId": "anos.official",
-  "sequence": 4,
-  "generatedAt": "2026-11-29T20:56:08Z",
-  "expiresAt": "2026-12-29T20:56:08Z",
+  "sequence": 5,
+  "generatedAt": "2026-11-29T22:00:55Z",
+  "expiresAt": "2026-12-29T22:00:55Z",
   "releases": [
     {
       "version": "0.1.0",
@@ -242,6 +242,66 @@
           "file": "anos-shared-types-0.3.0.tgz",
           "size": 13960,
           "sha256": "9ddbbe9c17237e3ba8e495e4d573bfa52d6100730f45817620079043707f136a"
+        }
+      ]
+    },
+    {
+      "version": "0.4.0",
+      "channel": "beta",
+      "commit": "28304d14dac90106134726dd0ea9272058504fca",
+      "publishedAt": "2026-11-29T22:00:55Z",
+      "releaseNotes": {
+        "vi": "SDK 0.4.0 beta có client Rust cho tệp hồ sơ cấp tổ chức, quyết toán và đọc theo khoảng byte.",
+        "en": "SDK 0.4.0 beta adds a Rust client for organization attachments, reconciliation, and byte-range reads."
+      },
+      "files": [
+        {
+          "kind": "rust",
+          "name": "anos-app-sdk",
+          "version": "0.4.0",
+          "file": "anos-app-sdk-0.4.0.tar.gz",
+          "size": 30451,
+          "sha256": "04f740e0922f21aa6e6e7b56f4f50346743a8b65a82174a5ea9832820fc6eeae"
+        },
+        {
+          "kind": "npm",
+          "name": "@anos/sdk",
+          "version": "0.4.0",
+          "file": "anos-sdk-0.4.0.tgz",
+          "size": 32666,
+          "sha256": "284f3f6b21e8b06c973f66d4756719ad1ee38104d263689b5fb8440ceb450b73"
+        },
+        {
+          "kind": "npm",
+          "name": "@anos/i18n",
+          "version": "0.4.0",
+          "file": "anos-i18n-0.4.0.tgz",
+          "size": 3155,
+          "sha256": "a1d2999f07434b2c65e89e7ccafb17e65192bc2d4924f51c1aa63236de1866a6"
+        },
+        {
+          "kind": "npm",
+          "name": "@anos/design-system",
+          "version": "0.4.0",
+          "file": "anos-design-system-0.4.0.tgz",
+          "size": 769886,
+          "sha256": "64080af55df43b5f854e3c9c8b4d1c769acfdc4d3ed932267682be31fa15209e"
+        },
+        {
+          "kind": "npm",
+          "name": "@anos/api-client",
+          "version": "0.4.0",
+          "file": "anos-api-client-0.4.0.tgz",
+          "size": 16342,
+          "sha256": "05d16015801b7f5a84b2a9708fa45a40737862789f9706434c575885efcc6487"
+        },
+        {
+          "kind": "npm",
+          "name": "@anos/shared-types",
+          "version": "0.4.0",
+          "file": "anos-shared-types-0.4.0.tgz",
+          "size": 13960,
+          "sha256": "186a812e7ab73856b776c27e75d8d4b714e180d1eeb870c9ed1f312e458fea13"
         }
       ]
     }
