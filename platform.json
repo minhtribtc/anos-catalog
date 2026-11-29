@@ -1,9 +1,9 @@
 {
   "formatVersion": 1,
   "catalogId": "anos.official",
-  "sequence": 9,
-  "generatedAt": "2026-11-29T21:41:52Z",
-  "expiresAt": "2026-12-29T21:41:52Z",
+  "sequence": 10,
+  "generatedAt": "2026-11-29T21:58:02Z",
+  "expiresAt": "2026-12-29T21:58:02Z",
   "releases": [
     {
       "version": "2.2.0",
@@ -107,6 +107,19 @@
       "releaseNotes": {
         "vi": "Quản trị Tệp hệ thống từ LAN, sửa quyền thư mục cá nhân lần đầu và đọc tệp theo khoảng byte ở Host Agent.",
         "en": "Manage System Files from LAN, correct first-run home permissions, and read byte ranges at the Host Agent."
+      }
+    },
+    {
+      "version": "3.4.0",
+      "channel": "stable",
+      "minFrom": "2.4.0",
+      "size": 12974356,
+      "sha256": "beed0ea7d54645e119c21823e74b2847a4d3629554a5e14a1739fe26346749fa",
+      "file": "anos_3.4.0_amd64.deb",
+      "publishedAt": "2026-11-29T21:58:02Z",
+      "releaseNotes": {
+        "vi": "Tệp hồ sơ do tổ chức sở hữu, có hạn mức, cấp và thu hồi quyền theo hồ sơ, đối soát placement và bảo vệ quyền sau khôi phục.",
+        "en": "Organization-owned attachments with project grants, quota, placement reconciliation, and guarded recovery."
       }
     }
   ]
