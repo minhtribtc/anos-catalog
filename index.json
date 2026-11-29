@@ -1,15 +1,22 @@
 {
   "formatVersion": 1,
   "catalogId": "anos.official",
-  "sequence": 40,
-  "generatedAt": "2026-11-29T11:01:49Z",
-  "expiresAt": "2026-12-29T11:01:49Z",
+  "sequence": 41,
+  "generatedAt": "2026-11-29T11:07:04Z",
+  "expiresAt": "2026-12-29T11:07:04Z",
   "publishers": [
     {
       "keyId": "82b6e931e888fc41",
       "name": "AnOS",
       "appIdPrefixes": [
         "anos."
+      ]
+    },
+    {
+      "keyId": "0e9bc132f38f3707",
+      "name": "VNCD Pro",
+      "appIdPrefixes": [
+        "vn.vncdpro.verifier"
       ]
     }
   ],
@@ -886,6 +893,53 @@
           "releaseNotes": {
             "vi": "Desktop giờ là gói riêng (Desktop 2.0.0), cài và cập nhật qua Kho ứng dụng như UI kit: sửa Desktop không cần phát hành lại cả nền tảng. Desktop đi kèm nền tảng vẫn được giữ làm bản dự phòng: gói Desktop thiếu, hỏng hay không qua kiểm tra thì AnOS tự dùng bản dự phòng, nên bạn luôn đăng nhập được và quay lại bản trước từ Kho ứng dụng (`/store/`). Cài đặt → Hệ thống có mục Desktop: xem Desktop đang chạy, mở bản dự phòng, và (chỉ System Admin, mặc định tắt, có ghi nhật ký) cho phép Desktop và UI kit của bên thứ ba.",
             "en": "The Desktop is now its own package (Desktop 2.0.0), installed and updated through the App Store like the UI kit: a Desktop fix no longer needs a whole platform release. The Desktop that ships with the platform stays as the fallback: when the Desktop package is missing, broken or fails its check, AnOS uses the fallback, so you can always sign in and roll back from the App Store (`/store/`). Settings → System has a Desktop section: see which Desktop runs, open the fallback, and (System Admins only, off by default, audited) allow third-party Desktops and UI kits."
+          }
+        }
+      ]
+    },
+    {
+      "appId": "vn.vncdpro.verifier",
+      "slug": "vncd-pro",
+      "name": {
+        "vi": "VNCD Pro",
+        "en": "VNCD Pro"
+      },
+      "description": {
+        "vi": "Đối chiếu BOQ Excel với catalog PDF, kiểm tra trích dẫn, chỉnh sửa đánh giá và xuất Excel.",
+        "en": "Verify Excel BOQs against PDF catalogs, review citations, update assessments, and export Excel."
+      },
+      "icon": "app",
+      "publisher": "0e9bc132f38f3707",
+      "channels": [
+        "stable"
+      ],
+      "versions": [
+        {
+          "version": "0.1.2",
+          "sequence": 3,
+          "kind": "backend",
+          "channel": "stable",
+          "file": "vncd-pro-backend-0.1.2.anospkg",
+          "size": 40496640,
+          "sha256": "d67a58094ea5d05aab40d25340ad8b5aeeb2286dcd09d7fd37719560ed560023",
+          "minAnOS": "2.4.0",
+          "releaseNotes": {
+            "vi": "Bản đầu cho một chủ dự án: nhập BOQ và PDF, xem trích dẫn, lưu đánh giá và xuất hai bản Excel.",
+            "en": "First release for a single project owner: import BOQs and PDFs, review citations, save assessments, and export two Excel versions."
+          }
+        },
+        {
+          "version": "0.1.2",
+          "sequence": 3,
+          "kind": "ui",
+          "channel": "stable",
+          "file": "vncd-pro-ui-0.1.2.anospkg",
+          "size": 4998144,
+          "sha256": "619804faae2d771bbfd08eadc1e87ddb11de424ea65cc87ab9a5376c08e7c3fb",
+          "minAnOS": "2.4.0",
+          "releaseNotes": {
+            "vi": "Bản đầu cho một chủ dự án: nhập BOQ và PDF, xem trích dẫn, lưu đánh giá và xuất hai bản Excel.",
+            "en": "First release for a single project owner: import BOQs and PDFs, review citations, save assessments, and export two Excel versions."
           }
         }
       ]
