@@ -1,9 +1,9 @@
 {
   "formatVersion": 1,
   "catalogId": "anos.official",
-  "sequence": 32,
-  "generatedAt": "2026-11-29T00:00:48Z",
-  "expiresAt": "2026-12-29T00:00:48Z",
+  "sequence": 33,
+  "generatedAt": "2026-11-29T00:02:02Z",
+  "expiresAt": "2026-12-29T00:02:02Z",
   "publishers": [
     {
       "keyId": "82b6e931e888fc41",
@@ -633,6 +633,20 @@
           "releaseNotes": {
             "vi": "Cập nhật hệ thống ngay trong AnOS: Cài đặt có mục Cập nhật hệ thống để xem bản mới và ghi chú, cài ngay, hẹn giờ, tự động trong khung giờ, hoặc tải tệp cập nhật lên khi không có mạng. Trước khi cài, AnOS kiểm chữ ký và tạo bản sao lưu; bản mới không chạy được thì tự quay về bản cũ, kể cả cơ sở dữ liệu. Màn hình chính báo đếm ngược trước khi cài và giữ lại bản nháp đang soạn. Kho ứng dụng: thẻ Cập nhật có lối tới Cập nhật hệ thống.",
             "en": "System updates from inside AnOS: Settings has a System update panel to see the new release and its notes, install now, at a set time, automatically in a window, or from an uploaded file when offline. Before installing, AnOS checks the signature and takes a backup; a release that does not start is rolled back automatically, database included. The Desktop counts down before an install and keeps unsaved drafts. App Store: the Updates tab links to System update."
+          }
+        },
+        {
+          "version": "2.1.0",
+          "sequence": 1795910508,
+          "kind": "ui",
+          "channel": "stable",
+          "file": "storage-ui-2.1.0.anospkg",
+          "size": 352256,
+          "sha256": "3677bfdc9cb2386f28b832d6975d4c5f04936d96d233bc6987d7c124ed715f72",
+          "minAnOS": "2.3.0",
+          "releaseNotes": {
+            "vi": "Gói của app khai báo khả năng và vai trò nó dùng; cần AnOS 2.3 trở lên. Giao diện chung (màu, skin, font, icon, kiểu nút) giờ là gói UI kit riêng, tải lúc chạy từ `/ui-kit/v1/`: phát hành UI kit một lần là mọi app và Desktop đổi theo, không cần dựng lại app. Khi chưa có gói UI kit, AnOS dùng bản dự phòng đi kèm.",
+            "en": "The app's packages declare the capabilities and roles it uses; it needs AnOS 2.3 or later. The shared look (colours, skins, fonts, icons, button styles) is now its own UI kit package, loaded at run time from `/ui-kit/v1/`: one UI kit release restyles every app and the Desktop without rebuilding them. Without a UI kit package AnOS uses the copy it ships with."
           }
         }
       ]
