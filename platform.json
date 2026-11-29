@@ -1,9 +1,9 @@
 {
   "formatVersion": 1,
   "catalogId": "anos.official",
-  "sequence": 7,
-  "generatedAt": "2026-11-29T18:29:50Z",
-  "expiresAt": "2026-12-29T18:29:50Z",
+  "sequence": 8,
+  "generatedAt": "2026-11-29T19:12:11Z",
+  "expiresAt": "2026-12-29T19:12:11Z",
   "releases": [
     {
       "version": "2.2.0",
@@ -81,6 +81,19 @@
       "releaseNotes": {
         "vi": "Chọn Desktop hoặc Launchpad sau khi đăng nhập, khi chế độ Tập trung hết cửa sổ hiển thị và sau khi tải lại hoặc mở khóa. Khay thông báo trượt từ bên phải và hiển thị nội dung theo từng sự kiện. Khôi phục lọc theo trạng thái đọc, lọc theo ứng dụng và xem thêm. Trong Desktop, tab thư mục của Tệp nằm cùng hàng với tên và các nút của cửa sổ, dành thêm chỗ cho danh sách tệp.",
         "en": "Choose Desktop or Launchpad after sign-in, when the last visible window leaves Focus mode, and after reloading or unlocking. The notification drawer slides in from the right and shows each event's details. Read-state filters, app filters and pagination are restored. In the Desktop, Files tabs share the title bar with the app name and window controls, leaving more room for files."
+      }
+    },
+    {
+      "version": "3.2.1",
+      "channel": "stable",
+      "minFrom": "2.4.0",
+      "size": 12769464,
+      "sha256": "42a40d7b1fc7ec8fe4cbe5de41d9438261198b1dca929aa393b794f4932f42d3",
+      "file": "anos_3.2.1_amd64.deb",
+      "publishedAt": "2026-11-29T19:12:11Z",
+      "releaseNotes": {
+        "vi": "Cửa sổ và Dock dùng bo góc mặc định 8 px. Khoảng cách cửa sổ và khoảng cách Dock tới mép màn hình mặc định là 2 px.",
+        "en": "Windows and the Dock use an 8 px default corner radius. Window spacing and the Dock's distance from the screen edge default to 2 px."
       }
     }
   ]
