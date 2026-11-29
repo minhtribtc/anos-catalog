@@ -1,9 +1,9 @@
 {
   "formatVersion": 1,
   "catalogId": "anos.official",
-  "sequence": 47,
-  "generatedAt": "2026-11-29T17:25:27Z",
-  "expiresAt": "2026-12-29T17:25:27Z",
+  "sequence": 48,
+  "generatedAt": "2026-11-29T17:49:30Z",
+  "expiresAt": "2026-12-29T17:49:30Z",
   "publishers": [
     {
       "keyId": "82b6e931e888fc41",
@@ -357,6 +357,20 @@
           }
         },
         {
+          "version": "2.3.0",
+          "sequence": 1795974487,
+          "kind": "backend",
+          "channel": "stable",
+          "file": "files-backend-2.3.0.anospkg",
+          "size": 9782784,
+          "sha256": "f3b0b9c711003e665e0d1655bdf3f7e1c8f7dbd150444b577526649413b7d089",
+          "minAnOS": "3.1.0",
+          "releaseNotes": {
+            "vi": "Tệp hệ thống cho phép System Admin xác thực lại và quản lý tệp của máy chủ từ một địa chỉ HTTPS quản trị riêng.",
+            "en": "System Files lets System Admins reauthenticate to manage host files from a separate administration HTTPS address."
+          }
+        },
+        {
           "version": "1.0.0",
           "sequence": 1795530976,
           "kind": "ui",
@@ -438,6 +452,20 @@
           "releaseNotes": {
             "vi": "Files có giao diện duyệt thư mục mới với các tab, lịch sử riêng từng tab và trạng thái chọn rõ ràng. Tải lên theo đúng thư mục đã chọn, xử lý riêng từng lượt trùng tên và kiểm tra tệp trước khi tải tiếp. Sửa thao tác chia sẻ, sao chép thư mục lớn, mở thư mục ghim từ Desktop và làm mới danh sách khi khôi phục từ thùng rác.",
             "en": "Uploads keep their chosen folder, handle name conflicts per batch, and verify the file before resuming. Files has a new browser layout, folder tabs with separate histories, and clearer selection states. Fix sharing, large-folder copies, pinned folders opened from the Desktop, and refreshing the file list during trash recovery."
+          }
+        },
+        {
+          "version": "2.3.0",
+          "sequence": 1795974487,
+          "kind": "ui",
+          "channel": "stable",
+          "file": "files-ui-2.3.0.anospkg",
+          "size": 441344,
+          "sha256": "ae2d668c3e0b2781d2e7d83370be45378075d664a491063aadaaea6d18e70c17",
+          "minAnOS": "3.1.0",
+          "releaseNotes": {
+            "vi": "Tệp hệ thống cho phép System Admin xác thực lại và quản lý tệp của máy chủ từ một địa chỉ HTTPS quản trị riêng.",
+            "en": "System Files lets System Admins reauthenticate to manage host files from a separate administration HTTPS address."
           }
         }
       ]
