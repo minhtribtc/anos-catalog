@@ -1,9 +1,9 @@
 {
   "formatVersion": 1,
   "catalogId": "anos.official",
-  "sequence": 1,
-  "generatedAt": "2026-11-29T00:04:42Z",
-  "expiresAt": "2026-12-29T00:04:42Z",
+  "sequence": 2,
+  "generatedAt": "2026-11-29T19:30:58Z",
+  "expiresAt": "2026-12-29T19:30:58Z",
   "releases": [
     {
       "version": "0.1.0",
@@ -62,6 +62,66 @@
           "file": "anos-shared-types-0.1.0.tgz",
           "size": 12933,
           "sha256": "3b528f1c9128c7c40accf655f00333ea8e8dff351b0e2adb91a7e4daf471cb61"
+        }
+      ]
+    },
+    {
+      "version": "0.2.0",
+      "channel": "beta",
+      "commit": "f52bc08b9ad22ec9dddbc1598d4fa0711416b6c3",
+      "publishedAt": "2026-11-29T19:30:58Z",
+      "releaseNotes": {
+        "vi": "Bản thử SDK TypeScript và Rust cho mẫu React/PDF.js, Vue và lưu trữ AnOS.",
+        "en": "TypeScript and Rust SDK preview for React/PDF.js, Vue and AnOS storage."
+      },
+      "files": [
+        {
+          "kind": "rust",
+          "name": "anos-app-sdk",
+          "version": "0.2.0",
+          "file": "anos-app-sdk-0.2.0.tar.gz",
+          "size": 22952,
+          "sha256": "2e170b26319a5f8ea272ff8b49a96fbca479c50988e4321e6a35b192474aabfc"
+        },
+        {
+          "kind": "npm",
+          "name": "@anos/sdk",
+          "version": "0.2.0",
+          "file": "anos-sdk-0.2.0.tgz",
+          "size": 31735,
+          "sha256": "5632f12007f82b0da56b250ca9ffae1f28abedb49104b9cca0445ccb1f8ce946"
+        },
+        {
+          "kind": "npm",
+          "name": "@anos/i18n",
+          "version": "0.2.0",
+          "file": "anos-i18n-0.2.0.tgz",
+          "size": 2151,
+          "sha256": "aadfedf0a0c13d5b3da0f157aaa270f49316dcc623ed19f7f5a806f433ecb0dd"
+        },
+        {
+          "kind": "npm",
+          "name": "@anos/design-system",
+          "version": "0.2.0",
+          "file": "anos-design-system-0.2.0.tgz",
+          "size": 768742,
+          "sha256": "e8021f13beea023b242e2b1615d652ece83940a71b61c012e7f6c8015307e69b"
+        },
+        {
+          "kind": "npm",
+          "name": "@anos/api-client",
+          "version": "0.2.0",
+          "file": "anos-api-client-0.2.0.tgz",
+          "size": 15409,
+          "sha256": "f1664e26137870a442744940542cfa6acda124d6a2ea2a988f5a51260348f2a7"
+        },
+        {
+          "kind": "npm",
+          "name": "@anos/shared-types",
+          "version": "0.2.0",
+          "file": "anos-shared-types-0.2.0.tgz",
+          "size": 12933,
+          "sha256": "f2bd2a8f2839b95f15b0ab229b0547d79c8d27c2a60e3f8eaef3b6c44da60b41"
         }
       ]
     }
