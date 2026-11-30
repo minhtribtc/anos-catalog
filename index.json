@@ -1,9 +1,9 @@
 {
   "formatVersion": 1,
   "catalogId": "anos.official",
-  "sequence": 64,
-  "generatedAt": "2026-11-30T11:00:56Z",
-  "expiresAt": "2026-12-30T11:00:56Z",
+  "sequence": 65,
+  "generatedAt": "2026-11-30T12:25:24Z",
+  "expiresAt": "2026-12-30T12:25:24Z",
   "publishers": [
     {
       "keyId": "82b6e931e888fc41",
@@ -427,6 +427,20 @@
           }
         },
         {
+          "version": "2.3.5",
+          "sequence": 1796041425,
+          "kind": "backend",
+          "channel": "stable",
+          "file": "files-backend-2.3.5.anospkg",
+          "size": 9799168,
+          "sha256": "02b348156f7230f872eabf5cb631451f6ae0c699260136592ed4aa171ed04e45",
+          "minAnOS": "3.5.0",
+          "releaseNotes": {
+            "vi": "Sysadmin xác thực và quản lý Tệp hệ thống ngay trong vùng duyệt của ứng dụng Tệp trên Desktop và khi mở Tệp độc lập.",
+            "en": "System Admins authenticate and manage System Files inside the Files browser in both the Desktop window and standalone Files."
+          }
+        },
+        {
           "version": "1.0.0",
           "sequence": 1795530976,
           "kind": "ui",
@@ -578,6 +592,20 @@
           "releaseNotes": {
             "vi": "Sysadmin mở Tệp hệ thống từ ứng dụng Tệp và xác thực lại trên địa chỉ AnOS đang dùng. Bỏ mục cấu hình địa chỉ LAN riêng khỏi Cài đặt.",
             "en": "System Admins open System Files from Files and reauthenticate on their existing AnOS address. Settings no longer asks for a separate LAN address."
+          }
+        },
+        {
+          "version": "2.3.5",
+          "sequence": 1796041425,
+          "kind": "ui",
+          "channel": "stable",
+          "file": "files-ui-2.3.5.anospkg",
+          "size": 479232,
+          "sha256": "ca4dc8db1b86cce2a53bb57d7c28413626dbc8ccf496948e6d0bf1140c473215",
+          "minAnOS": "3.5.0",
+          "releaseNotes": {
+            "vi": "Sysadmin xác thực và quản lý Tệp hệ thống ngay trong vùng duyệt của ứng dụng Tệp trên Desktop và khi mở Tệp độc lập.",
+            "en": "System Admins authenticate and manage System Files inside the Files browser in both the Desktop window and standalone Files."
           }
         }
       ]
