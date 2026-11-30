@@ -1,9 +1,9 @@
 {
   "formatVersion": 1,
   "catalogId": "anos.official",
-  "sequence": 79,
-  "generatedAt": "2026-11-30T17:16:21Z",
-  "expiresAt": "2026-12-30T17:16:21Z",
+  "sequence": 80,
+  "generatedAt": "2026-11-30T17:25:53Z",
+  "expiresAt": "2026-12-30T17:25:53Z",
   "publishers": [
     {
       "keyId": "82b6e931e888fc41",
@@ -1069,6 +1069,20 @@
           "releaseNotes": {
             "vi": "Khay Thông báo dùng quy tắc chuyển động chung của Design System và tắt dịch chuyển khi người dùng chọn Giảm chuyển động. Khay Thông báo tự co theo nội dung, có ba vị trí và năm hiệu ứng mở. Yêu cầu chờ duyệt mở thẳng đến màn hình xử lý, còn các mốc của cùng lần cập nhật được gộp lại.",
             "en": "The notification drawer uses the Design System motion rules and disables translation when reduced motion is requested. The notification drawer sizes to its contents and offers three placements and five opening animations. Pending requests open the review screen, and steps of the same update are grouped."
+          }
+        },
+        {
+          "version": "3.3.1",
+          "sequence": 1796059528,
+          "kind": "ui",
+          "channel": "stable",
+          "file": "settings-ui-3.3.1.anospkg",
+          "size": 627712,
+          "sha256": "d82ccafae865dacc967bef0df5da534f31ca12fcb24bb0200e4b4543a81effb2",
+          "minAnOS": "3.6.0",
+          "releaseNotes": {
+            "vi": "Cài đặt tự đọc lại tiến độ cập nhật sau khi tải lại trang, giữ đúng thao tác khi nhập lại mã xác thực và chỉ báo đã lưu chính sách khi nhận được giá trị xác nhận. Cài đặt kiểm tra lại trạng thái sau lỗi khi yêu cầu sao lưu hoặc đổi tin cậy nhà phát hành. Bản nháp, lối tắt và hình nền được giữ đúng khi lưu lại.",
+            "en": "Settings resumes tracking system updates after a page reload, keeps the requested action when correcting a verification code, and confirms update policy saves against the returned setting. Settings checks the current state after an error requesting a backup or changing publisher trust. Drafts, shortcuts and wallpapers are preserved when retrying a save."
           }
         }
       ]
