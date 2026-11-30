@@ -1,9 +1,9 @@
 {
   "formatVersion": 1,
   "catalogId": "anos.official",
-  "sequence": 76,
-  "generatedAt": "2026-11-30T15:07:26Z",
-  "expiresAt": "2026-12-30T15:07:26Z",
+  "sequence": 77,
+  "generatedAt": "2026-11-30T15:12:22Z",
+  "expiresAt": "2026-12-30T15:12:22Z",
   "publishers": [
     {
       "keyId": "82b6e931e888fc41",
@@ -1545,6 +1545,20 @@
           }
         },
         {
+          "version": "0.1.4",
+          "sequence": 5,
+          "kind": "backend",
+          "channel": "stable",
+          "file": "vncd-pro-backend-0.1.4.anospkg",
+          "size": 40947712,
+          "sha256": "b7da4f5c81b762fe6a2664606fde071b799ca2c5aedc23bafdd9cddce4a7e44c",
+          "minAnOS": "3.7.0",
+          "releaseNotes": {
+            "vi": "Hồ sơ mới có thể lưu tệp trong kho tổ chức và cấp hoặc thu hồi quyền theo từng thành viên.",
+            "en": "New projects can store attachments in organization storage and grant or revoke access by project member."
+          }
+        },
+        {
           "version": "0.1.2",
           "sequence": 3,
           "kind": "ui",
@@ -1570,6 +1584,20 @@
           "releaseNotes": {
             "vi": "Cập nhật tích hợp SDK AnOS cho BOQ, trình đọc PDF, chỉnh sửa đánh giá và xuất Excel.",
             "en": "Updated AnOS SDK integration for BOQs, PDF viewing, review edits and Excel export."
+          }
+        },
+        {
+          "version": "0.1.4",
+          "sequence": 5,
+          "kind": "ui",
+          "channel": "stable",
+          "file": "vncd-pro-ui-0.1.4.anospkg",
+          "size": 5015552,
+          "sha256": "4df44344aacfeaf870e7c2ad2fd6155c2c3d0cb7ac47b0a451f943743da18bdd",
+          "minAnOS": "3.7.0",
+          "releaseNotes": {
+            "vi": "Hồ sơ mới có thể lưu tệp trong kho tổ chức và cấp hoặc thu hồi quyền theo từng thành viên.",
+            "en": "New projects can store attachments in organization storage and grant or revoke access by project member."
           }
         }
       ]
