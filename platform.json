@@ -1,9 +1,9 @@
 {
   "formatVersion": 1,
   "catalogId": "anos.official",
-  "sequence": 12,
-  "generatedAt": "2026-11-30T13:20:51Z",
-  "expiresAt": "2026-12-30T13:20:51Z",
+  "sequence": 13,
+  "generatedAt": "2026-11-30T14:41:41Z",
+  "expiresAt": "2026-12-30T14:41:41Z",
   "releases": [
     {
       "version": "2.2.0",
@@ -146,6 +146,19 @@
       "releaseNotes": {
         "vi": "Tệp hệ thống có menu chuột phải trên từng mục và vùng trống trong ứng dụng Tệp. Gỡ trang Tệp hệ thống riêng và lệnh mở trang ấy từ Desktop.",
         "en": "System Files has context menus on entries and empty space in Files. The separate System Files page and its Desktop launcher have been removed."
+      }
+    },
+    {
+      "version": "3.6.0",
+      "channel": "stable",
+      "minFrom": "2.4.0",
+      "size": 12853456,
+      "sha256": "67d275a1fbcb206433171aa45b18adae5a866d735f8cc992370992a114f54d66",
+      "file": "anos_3.6.0_amd64.deb",
+      "publishedAt": "2026-11-30T14:41:41Z",
+      "releaseNotes": {
+        "vi": "Khay Thông báo dùng quy tắc chuyển động chung của Design System và tắt dịch chuyển khi người dùng chọn Giảm chuyển động. Khay Thông báo tự co theo nội dung, có ba vị trí và năm hiệu ứng mở. Yêu cầu chờ duyệt mở thẳng đến màn hình xử lý, còn các mốc của cùng lần cập nhật được gộp lại.",
+        "en": "The notification drawer uses the Design System motion rules and disables translation when reduced motion is requested. The notification drawer sizes to its contents and offers three placements and five opening animations. Pending requests open the review screen, and steps of the same update are grouped."
       }
     }
   ]
