@@ -1,9 +1,9 @@
 {
   "formatVersion": 1,
   "catalogId": "anos.official",
-  "sequence": 68,
-  "generatedAt": "2026-11-30T14:33:53Z",
-  "expiresAt": "2026-12-30T14:33:53Z",
+  "sequence": 69,
+  "generatedAt": "2026-11-30T14:36:07Z",
+  "expiresAt": "2026-12-30T14:36:07Z",
   "publishers": [
     {
       "keyId": "82b6e931e888fc41",
@@ -1369,6 +1369,20 @@
           "releaseNotes": {
             "vi": "Công cụ viết app có mẫu React và Vue, hỗ trợ đóng gói PDF.js và xuất kết quả kiểm gói dưới dạng JSON. Bộ SDK dùng chung bổ sung client theo ngữ cảnh phiên và API Rust cho thao tác lưu trữ. Tệp hệ thống có menu chuột phải trên từng mục và vùng trống trong ứng dụng Tệp. Gỡ trang Tệp hệ thống riêng và lệnh mở trang ấy từ Desktop. SDK Rust có client cho hàng đợi công việc và Model Gateway. App có thể theo dõi quyền xử lý công việc và đọc chính sách mô hình qua API có kiểu.",
             "en": "The author tools add React and Vue templates, PDF.js asset packaging and JSON package validation. The shared SDK adds a session-bound client and Rust APIs for storage operations. System Files has context menus on entries and empty space in Files. The separate System Files page and its Desktop launcher have been removed. The Rust SDK adds clients for the job queue and Model Gateway. Apps can track the current job lease and read model policy through typed APIs."
+          }
+        },
+        {
+          "version": "3.4.0",
+          "sequence": 1796049355,
+          "kind": "ui",
+          "channel": "stable",
+          "file": "desktop-ui-3.4.0.anospkg",
+          "size": 657408,
+          "sha256": "2917a1b2b987434f4712b8a1d6e542115ec942254ba815c937dd187bad45c5c2",
+          "minAnOS": "3.6.0",
+          "releaseNotes": {
+            "vi": "Khay Thông báo dùng quy tắc chuyển động chung của Design System và tắt dịch chuyển khi người dùng chọn Giảm chuyển động. Khay Thông báo tự co theo nội dung, có ba vị trí và năm hiệu ứng mở. Yêu cầu chờ duyệt mở thẳng đến màn hình xử lý, còn các mốc của cùng lần cập nhật được gộp lại.",
+            "en": "The notification drawer uses the Design System motion rules and disables translation when reduced motion is requested. The notification drawer sizes to its contents and offers three placements and five opening animations. Pending requests open the review screen, and steps of the same update are grouped."
           }
         }
       ]
