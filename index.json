@@ -1,9 +1,9 @@
 {
   "formatVersion": 1,
   "catalogId": "anos.official",
-  "sequence": 73,
-  "generatedAt": "2026-11-30T15:01:48Z",
-  "expiresAt": "2026-12-30T15:01:48Z",
+  "sequence": 74,
+  "generatedAt": "2026-11-30T15:03:56Z",
+  "expiresAt": "2026-12-30T15:03:56Z",
   "publishers": [
     {
       "keyId": "82b6e931e888fc41",
@@ -1144,6 +1144,20 @@
           "releaseNotes": {
             "vi": "Công cụ viết app có mẫu React và Vue, hỗ trợ đóng gói PDF.js và xuất kết quả kiểm gói dưới dạng JSON. Bộ SDK dùng chung bổ sung client theo ngữ cảnh phiên và API Rust cho thao tác lưu trữ. SDK Rust có client cho hàng đợi công việc và Model Gateway. App có thể theo dõi quyền xử lý công việc và đọc chính sách mô hình qua API có kiểu. Hiển thị thông báo tiếng Việt và tiếng Anh khi ứng dụng chưa được bật lưu trữ theo tổ chức hoặc vùng tệp đính kèm đã tồn tại.",
             "en": "The author tools add React and Vue templates, PDF.js asset packaging and JSON package validation. The shared SDK adds a session-bound client and Rust APIs for storage operations. The Rust SDK adds clients for the job queue and Model Gateway. Apps can track the current job lease and read model policy through typed APIs. Hiển thị thông báo tiếng Việt và tiếng Anh khi ứng dụng chưa được bật lưu trữ theo tổ chức hoặc vùng tệp đính kèm đã tồn tại."
+          }
+        },
+        {
+          "version": "2.2.0",
+          "sequence": 1796051025,
+          "kind": "ui",
+          "channel": "stable",
+          "file": "storage-ui-2.2.0.anospkg",
+          "size": 368640,
+          "sha256": "ee6399f08cb23f6020fcf212877db231642e40a9f3f0e1a708b8611c087d6c66",
+          "minAnOS": "3.7.0",
+          "releaseNotes": {
+            "vi": "Quản trị viên chọn tổ chức đích, xem trước và xác nhận chuyển thư mục Files cũ. Chủ thư mục xem và phê duyệt đúng yêu cầu trong Files. Khay Thông báo dùng quy tắc chuyển động chung của Design System và tắt dịch chuyển khi người dùng chọn Giảm chuyển động. Kiểm tra đóng gói Lưu trữ phân biệt truy vấn duyệt quota của Desktop với màn hình Lưu trữ.",
+            "en": "Administrators choose, preview and confirm an organization as the destination for a legacy Files home. The owner reviews and approves that specific request in Files. The notification drawer uses the Design System motion rules and disables translation when reduced motion is requested. Storage package checks distinguish Desktop quota review from the Storage screen."
           }
         }
       ]
