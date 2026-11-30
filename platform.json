@@ -1,9 +1,9 @@
 {
   "formatVersion": 1,
   "catalogId": "anos.official",
-  "sequence": 15,
-  "generatedAt": "2026-11-30T17:18:56Z",
-  "expiresAt": "2026-12-30T17:18:56Z",
+  "sequence": 16,
+  "generatedAt": "2026-11-30T18:59:14Z",
+  "expiresAt": "2026-12-30T18:59:14Z",
   "releases": [
     {
       "version": "2.2.0",
@@ -185,6 +185,19 @@
       "releaseNotes": {
         "vi": "Khay Thông báo bám sát mẫu với biểu tượng nguồn có nền màu, nhãn phê duyệt nổi bật và khoảng trống rõ phía trên Dock. Khay trượt vào từ ngoài cạnh màn hình đã chọn. Gộp lại lịch sử cập nhật đã ghi từ phiên bản cũ khi dữ liệu có mã lần chạy hợp lệ.",
         "en": "Match the notification drawer reference with tinted source icons, a distinct review label and more space above the Dock. Slides start outside the selected screen edge. Restore grouping for older update notices when the stored data identifies the run."
+      }
+    },
+    {
+      "version": "3.7.2",
+      "channel": "stable",
+      "minFrom": "2.4.0",
+      "size": 13005700,
+      "sha256": "fb9967eca99b772e0924a1aeb0a8648272097485bf217338ca601bf2191fe08b",
+      "file": "anos_3.7.2_amd64.deb",
+      "publishedAt": "2026-11-30T18:59:14Z",
+      "releaseNotes": {
+        "vi": "Nhật ký: đọc lỗi kiểm toán nhanh hơn, tra người thực hiện theo tên đăng nhập hoặc ID và xuất CSV theo bộ lọc đang hiển thị. Các bước Tệp hệ thống mới có thể đối chiếu bằng cùng mã tương quan.",
+        "en": "Logs: read audit failures faster, find actors by login or ID, and export the displayed filters to CSV. New System Files audit phases share a correlation ID."
       }
     }
   ]
