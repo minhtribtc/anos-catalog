@@ -1,9 +1,9 @@
 {
   "formatVersion": 1,
   "catalogId": "anos.official",
-  "sequence": 65,
-  "generatedAt": "2026-11-30T12:25:24Z",
-  "expiresAt": "2026-12-30T12:25:24Z",
+  "sequence": 66,
+  "generatedAt": "2026-11-30T13:14:56Z",
+  "expiresAt": "2026-12-30T13:14:56Z",
   "publishers": [
     {
       "keyId": "82b6e931e888fc41",
@@ -441,6 +441,20 @@
           }
         },
         {
+          "version": "2.3.6",
+          "sequence": 1796044372,
+          "kind": "backend",
+          "channel": "stable",
+          "file": "files-backend-2.3.6.anospkg",
+          "size": 9799168,
+          "sha256": "df95d9c92cc95c59faa7e565fabadb954df35aceb087b9d750314ac04eff35ab",
+          "minAnOS": "3.5.0",
+          "releaseNotes": {
+            "vi": "Tệp hệ thống có menu chuột phải trên từng mục và vùng trống trong ứng dụng Tệp. Gỡ trang Tệp hệ thống riêng và lệnh mở trang ấy từ Desktop.",
+            "en": "System Files has context menus on entries and empty space in Files. The separate System Files page and its Desktop launcher have been removed."
+          }
+        },
+        {
           "version": "1.0.0",
           "sequence": 1795530976,
           "kind": "ui",
@@ -606,6 +620,20 @@
           "releaseNotes": {
             "vi": "Sysadmin xác thực và quản lý Tệp hệ thống ngay trong vùng duyệt của ứng dụng Tệp trên Desktop và khi mở Tệp độc lập.",
             "en": "System Admins authenticate and manage System Files inside the Files browser in both the Desktop window and standalone Files."
+          }
+        },
+        {
+          "version": "2.3.6",
+          "sequence": 1796044372,
+          "kind": "ui",
+          "channel": "stable",
+          "file": "files-ui-2.3.6.anospkg",
+          "size": 480256,
+          "sha256": "a3e2af33cd812230161d1ae13392ebb99aff5bc2cdad2ace22ead7f119bed886",
+          "minAnOS": "3.5.0",
+          "releaseNotes": {
+            "vi": "Tệp hệ thống có menu chuột phải trên từng mục và vùng trống trong ứng dụng Tệp. Gỡ trang Tệp hệ thống riêng và lệnh mở trang ấy từ Desktop.",
+            "en": "System Files has context menus on entries and empty space in Files. The separate System Files page and its Desktop launcher have been removed."
           }
         }
       ]
