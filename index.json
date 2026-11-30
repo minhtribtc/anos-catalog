@@ -1,9 +1,9 @@
 {
   "formatVersion": 1,
   "catalogId": "anos.official",
-  "sequence": 60,
-  "generatedAt": "2026-11-29T21:47:44Z",
-  "expiresAt": "2026-12-29T21:47:44Z",
+  "sequence": 61,
+  "generatedAt": "2026-11-30T09:58:40Z",
+  "expiresAt": "2026-12-30T09:58:40Z",
   "publishers": [
     {
       "keyId": "82b6e931e888fc41",
@@ -1265,6 +1265,20 @@
           }
         },
         {
+          "version": "0.1.3",
+          "sequence": 4,
+          "kind": "backend",
+          "channel": "stable",
+          "file": "vncd-pro-backend-0.1.3.anospkg",
+          "size": 40515072,
+          "sha256": "8c0a0faae72f324ad0c54d97327766277cf3461f455ae6f723b1801a38a55a56",
+          "minAnOS": "2.4.0",
+          "releaseNotes": {
+            "vi": "Cập nhật tích hợp SDK AnOS cho BOQ, trình đọc PDF, chỉnh sửa đánh giá và xuất Excel.",
+            "en": "Updated AnOS SDK integration for BOQs, PDF viewing, review edits and Excel export."
+          }
+        },
+        {
           "version": "0.1.2",
           "sequence": 3,
           "kind": "ui",
@@ -1276,6 +1290,20 @@
           "releaseNotes": {
             "vi": "Bản đầu cho một chủ dự án: nhập BOQ và PDF, xem trích dẫn, lưu đánh giá và xuất hai bản Excel.",
             "en": "First release for a single project owner: import BOQs and PDFs, review citations, save assessments, and export two Excel versions."
+          }
+        },
+        {
+          "version": "0.1.3",
+          "sequence": 4,
+          "kind": "ui",
+          "channel": "stable",
+          "file": "vncd-pro-ui-0.1.3.anospkg",
+          "size": 5003776,
+          "sha256": "e34b569d93477c753a248a1d01a0732d65612d87974395f562f0d88af3ffd513",
+          "minAnOS": "2.4.0",
+          "releaseNotes": {
+            "vi": "Cập nhật tích hợp SDK AnOS cho BOQ, trình đọc PDF, chỉnh sửa đánh giá và xuất Excel.",
+            "en": "Updated AnOS SDK integration for BOQs, PDF viewing, review edits and Excel export."
           }
         }
       ]
