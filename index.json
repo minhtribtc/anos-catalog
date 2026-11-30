@@ -1,9 +1,9 @@
 {
   "formatVersion": 1,
   "catalogId": "anos.official",
-  "sequence": 82,
-  "generatedAt": "2026-11-30T20:18:10Z",
-  "expiresAt": "2026-12-30T20:18:10Z",
+  "sequence": 83,
+  "generatedAt": "2026-11-30T20:20:12Z",
+  "expiresAt": "2026-12-30T20:20:12Z",
   "publishers": [
     {
       "keyId": "82b6e931e888fc41",
@@ -1228,6 +1228,20 @@
           "releaseNotes": {
             "vi": "Quản trị viên chọn tổ chức đích, xem trước và xác nhận chuyển thư mục Files cũ. Chủ thư mục xem và phê duyệt đúng yêu cầu trong Files. Khay Thông báo dùng quy tắc chuyển động chung của Design System và tắt dịch chuyển khi người dùng chọn Giảm chuyển động. Kiểm tra đóng gói Lưu trữ phân biệt truy vấn duyệt quota của Desktop với màn hình Lưu trữ.",
             "en": "Administrators choose, preview and confirm an organization as the destination for a legacy Files home. The owner reviews and approves that specific request in Files. The notification drawer uses the Design System motion rules and disables translation when reduced motion is requested. Storage package checks distinguish Desktop quota review from the Storage screen."
+          }
+        },
+        {
+          "version": "2.2.1",
+          "sequence": 1796070004,
+          "kind": "ui",
+          "channel": "stable",
+          "file": "storage-ui-2.2.1.anospkg",
+          "size": 353280,
+          "sha256": "c976815194aa98d8e4963a0481ae6c527b4bf94a4328764178edf9730bf0e257",
+          "minAnOS": "3.8.0",
+          "releaseNotes": {
+            "vi": "Lưu trữ hiển thị hạn mức theo tổ chức và tập trung việc chuyển dữ liệu cũ vào khu vực duyệt riêng.",
+            "en": "Storage shows organization quotas and gives retained legacy data a dedicated migration area."
           }
         }
       ]
