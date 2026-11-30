@@ -1,9 +1,9 @@
 {
   "formatVersion": 1,
   "catalogId": "anos.official",
-  "sequence": 5,
-  "generatedAt": "2026-11-29T22:00:55Z",
-  "expiresAt": "2026-12-29T22:00:55Z",
+  "sequence": 6,
+  "generatedAt": "2026-11-30T09:54:48Z",
+  "expiresAt": "2026-12-30T09:54:48Z",
   "releases": [
     {
       "version": "0.1.0",
@@ -247,12 +247,12 @@
     },
     {
       "version": "0.4.0",
-      "channel": "beta",
+      "channel": "stable",
       "commit": "28304d14dac90106134726dd0ea9272058504fca",
       "publishedAt": "2026-11-29T22:00:55Z",
       "releaseNotes": {
-        "vi": "SDK 0.4.0 beta có client Rust cho tệp hồ sơ cấp tổ chức, quyết toán và đọc theo khoảng byte.",
-        "en": "SDK 0.4.0 beta adds a Rust client for organization attachments, reconciliation, and byte-range reads."
+        "vi": "SDK 0.4.0 ổn định với client Rust cho Jobs, Model Gateway, tệp hồ sơ cấp tổ chức, quyết toán và đọc theo khoảng byte. Điều khoản phân phối ứng dụng có nhúng SDK theo D-96.",
+        "en": "Stable SDK 0.4.0 includes Rust clients for Jobs, Model Gateway, organization attachments, reconciliation, and byte-range reads. App distribution terms follow D-96."
       },
       "files": [
         {
