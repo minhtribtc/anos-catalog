@@ -1,9 +1,9 @@
 {
   "formatVersion": 1,
   "catalogId": "anos.official",
-  "sequence": 72,
-  "generatedAt": "2026-11-30T14:45:05Z",
-  "expiresAt": "2026-12-30T14:45:05Z",
+  "sequence": 73,
+  "generatedAt": "2026-11-30T15:01:48Z",
+  "expiresAt": "2026-12-30T15:01:48Z",
   "publishers": [
     {
       "keyId": "82b6e931e888fc41",
@@ -455,6 +455,20 @@
           }
         },
         {
+          "version": "2.4.0",
+          "sequence": 1796050846,
+          "kind": "backend",
+          "channel": "stable",
+          "file": "files-backend-2.4.0.anospkg",
+          "size": 9799680,
+          "sha256": "4bfb548d8a3444a02a2901fa2e141cb45c468cfd7167a6f6cf8b644396c55a03",
+          "minAnOS": "3.7.0",
+          "releaseNotes": {
+            "vi": "Quản trị viên chọn tổ chức đích, xem trước và xác nhận chuyển thư mục Files cũ. Chủ thư mục xem và phê duyệt đúng yêu cầu trong Files. Khay Thông báo dùng quy tắc chuyển động chung của Design System và tắt dịch chuyển khi người dùng chọn Giảm chuyển động. Chuẩn hóa định dạng mã Rust dùng chung để kiểm tra định dạng chạy qua. Hành vi ứng dụng giữ nguyên. Tệp hệ thống thêm nhãn trợ năng cho biểu mẫu mở khóa và nhập đường dẫn.",
+            "en": "Administrators choose, preview and confirm an organization as the destination for a legacy Files home. The owner reviews and approves that specific request in Files. The notification drawer uses the Design System motion rules and disables translation when reduced motion is requested. Apply the shared Rust source formatting required by the formatter. Application behavior is unchanged. System Files labels the unlock and path forms for assistive technology."
+          }
+        },
+        {
           "version": "1.0.0",
           "sequence": 1795530976,
           "kind": "ui",
@@ -634,6 +648,20 @@
           "releaseNotes": {
             "vi": "Tệp hệ thống có menu chuột phải trên từng mục và vùng trống trong ứng dụng Tệp. Gỡ trang Tệp hệ thống riêng và lệnh mở trang ấy từ Desktop.",
             "en": "System Files has context menus on entries and empty space in Files. The separate System Files page and its Desktop launcher have been removed."
+          }
+        },
+        {
+          "version": "2.4.0",
+          "sequence": 1796050846,
+          "kind": "ui",
+          "channel": "stable",
+          "file": "files-ui-2.4.0.anospkg",
+          "size": 483840,
+          "sha256": "f3450f054f9227c73b8b62ecd39b82624112623ce89aba9d069e5f85df44ecf8",
+          "minAnOS": "3.7.0",
+          "releaseNotes": {
+            "vi": "Quản trị viên chọn tổ chức đích, xem trước và xác nhận chuyển thư mục Files cũ. Chủ thư mục xem và phê duyệt đúng yêu cầu trong Files. Khay Thông báo dùng quy tắc chuyển động chung của Design System và tắt dịch chuyển khi người dùng chọn Giảm chuyển động. Chuẩn hóa định dạng mã Rust dùng chung để kiểm tra định dạng chạy qua. Hành vi ứng dụng giữ nguyên. Tệp hệ thống thêm nhãn trợ năng cho biểu mẫu mở khóa và nhập đường dẫn.",
+            "en": "Administrators choose, preview and confirm an organization as the destination for a legacy Files home. The owner reviews and approves that specific request in Files. The notification drawer uses the Design System motion rules and disables translation when reduced motion is requested. Apply the shared Rust source formatting required by the formatter. Application behavior is unchanged. System Files labels the unlock and path forms for assistive technology."
           }
         }
       ]
