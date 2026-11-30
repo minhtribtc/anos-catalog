@@ -1,9 +1,9 @@
 {
   "formatVersion": 1,
   "catalogId": "anos.official",
-  "sequence": 71,
-  "generatedAt": "2026-11-30T14:39:55Z",
-  "expiresAt": "2026-12-30T14:39:55Z",
+  "sequence": 72,
+  "generatedAt": "2026-11-30T14:45:05Z",
+  "expiresAt": "2026-12-30T14:45:05Z",
   "publishers": [
     {
       "keyId": "82b6e931e888fc41",
@@ -1205,6 +1205,20 @@
           "releaseNotes": {
             "vi": "Cập nhật hệ thống: bấm cài là thấy ngay từng bước (kiểm tra, tải với thanh tiến trình và số byte, kiểm gói, chờ giờ cài, cài, khởi động lại, xong hay lỗi); tải lại trang vẫn thấy tiến trình vì trạng thái lấy từ máy chủ. Mọi lần bị từ chối đều có mã lỗi và lời giải thích; Core ghi lại lần từ chối gần nhất và ghi audit cho cả lỗi kho phát hành. Xác thực lại hiện trong hộp thoại, rồi tự gửi lại yêu cầu. System Admin nhận thông báo khi có bản mới, khi bắt đầu, khi xong hay khi lỗi; Cài đặt hiện số việc cần xem cạnh Cập nhật hệ thống. Thêm chi tiết bản phát hành (kênh, kích thước, mã băm, trang phát hành). Core kiểm kho phát hành có giới hạn 45 giây và kiểm định kỳ cả khi cập nhật thủ công. Kho ứng dụng mở được trên trang riêng `/store/`, không cần Desktop: khi Desktop hỏng, System Admin vào đây để quay Desktop về bản trước.",
             "en": "System update: installing shows each step at once (check, download with a progress bar and bytes, verify, wait, install, restart, done or failed); a reload shows the same progress, read from the server. Every refusal has an error code and an explanation; Core keeps the last refusal and audits catalog failures too. Reauthentication opens a dialog and sends the request again. System Admins get notices when a release is available, starts, is installed or fails; Settings shows a count beside System update. Release details (channel, size, digest, release page). Core's catalog check has a 45-second limit and also runs periodically in manual mode. The App Store opens on a page of its own at `/store/`, without the Desktop: when the Desktop is broken, a System Admin rolls it back there."
+          }
+        },
+        {
+          "version": "2.3.1",
+          "sequence": 1796049897,
+          "kind": "ui",
+          "channel": "stable",
+          "file": "store-ui-2.3.1.anospkg",
+          "size": 295936,
+          "sha256": "9e9037c390a04bc80e5bc15af43baa9e5ffbe2b8166c607ec2d11b4af9c036d7",
+          "minAnOS": "2.4.0",
+          "releaseNotes": {
+            "vi": "Công cụ viết app có mẫu React và Vue, hỗ trợ đóng gói PDF.js và xuất kết quả kiểm gói dưới dạng JSON. Bộ SDK dùng chung bổ sung client theo ngữ cảnh phiên và API Rust cho thao tác lưu trữ. Khay Thông báo dùng quy tắc chuyển động chung của Design System và tắt dịch chuyển khi người dùng chọn Giảm chuyển động. SDK Rust có client cho hàng đợi công việc và Model Gateway. App có thể theo dõi quyền xử lý công việc và đọc chính sách mô hình qua API có kiểu. Kho ứng dụng giải thích cách cấp quyền khi app đã cài nhưng chưa hiện trên Desktop.",
+            "en": "The author tools add React and Vue templates, PDF.js asset packaging and JSON package validation. The shared SDK adds a session-bound client and Rust APIs for storage operations. The notification drawer uses the Design System motion rules and disables translation when reduced motion is requested. The Rust SDK adds clients for the job queue and Model Gateway. Apps can track the current job lease and read model policy through typed APIs. App Store guides administrators to organization access settings when an installed app is missing from the Desktop."
           }
         }
       ]
