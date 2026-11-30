@@ -1,9 +1,9 @@
 {
   "formatVersion": 1,
   "catalogId": "anos.official",
-  "sequence": 83,
-  "generatedAt": "2026-11-30T20:20:12Z",
-  "expiresAt": "2026-12-30T20:20:12Z",
+  "sequence": 84,
+  "generatedAt": "2026-11-30T20:22:31Z",
+  "expiresAt": "2026-12-30T20:22:31Z",
   "publishers": [
     {
       "keyId": "82b6e931e888fc41",
@@ -1125,6 +1125,20 @@
           "releaseNotes": {
             "vi": "Cài đặt tự đọc lại tiến độ cập nhật sau khi tải lại trang, giữ đúng thao tác khi nhập lại mã xác thực và chỉ báo đã lưu chính sách khi nhận được giá trị xác nhận. Cài đặt kiểm tra lại trạng thái sau lỗi khi yêu cầu sao lưu hoặc đổi tin cậy nhà phát hành. Bản nháp, lối tắt và hình nền được giữ đúng khi lưu lại.",
             "en": "Settings resumes tracking system updates after a page reload, keeps the requested action when correcting a verification code, and confirms update policy saves against the returned setting. Settings checks the current state after an error requesting a backup or changing publisher trust. Drafts, shortcuts and wallpapers are preserved when retrying a save."
+          }
+        },
+        {
+          "version": "3.3.2",
+          "sequence": 1796070142,
+          "kind": "ui",
+          "channel": "stable",
+          "file": "settings-ui-3.3.2.anospkg",
+          "size": 627712,
+          "sha256": "2c36638e9a005523f420c6e5dd67c12f6e159a2563edbfe7f033dec503785cde",
+          "minAnOS": "3.8.0",
+          "releaseNotes": {
+            "vi": "Cài đặt giải thích quyền duyệt yêu cầu dung lượng theo tổ chức.",
+            "en": "Settings explains who can review an organization's storage quota requests."
           }
         }
       ]
