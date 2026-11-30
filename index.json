@@ -1,9 +1,9 @@
 {
   "formatVersion": 1,
   "catalogId": "anos.official",
-  "sequence": 63,
-  "generatedAt": "2026-11-30T10:59:19Z",
-  "expiresAt": "2026-12-30T10:59:19Z",
+  "sequence": 64,
+  "generatedAt": "2026-11-30T11:00:56Z",
+  "expiresAt": "2026-12-30T11:00:56Z",
   "publishers": [
     {
       "keyId": "82b6e931e888fc41",
@@ -929,6 +929,20 @@
           "releaseNotes": {
             "vi": "Công cụ viết app có mẫu React và Vue, hỗ trợ đóng gói PDF.js và xuất kết quả kiểm gói dưới dạng JSON. Bộ SDK dùng chung bổ sung client theo ngữ cảnh phiên và API Rust cho thao tác lưu trữ. SDK Rust có client cho hàng đợi công việc và Model Gateway. App có thể theo dõi quyền xử lý công việc và đọc chính sách mô hình qua API có kiểu. Phần Bắt đầu trong Cài đặt hướng dẫn dùng AnOS cá nhân hoặc theo tổ chức và mở ứng dụng đầu tiên từ các app phiên hiện tại được phép sử dụng. Cài đặt có thể bật Tệp hệ thống qua IP LAN. AnOS tự tạo chứng chỉ cho cổng quản trị HTTPS riêng và hiện dấu vân tay để chủ máy xác minh trên máy khách.",
             "en": "The author tools add React and Vue templates, PDF.js asset packaging and JSON package validation. The shared SDK adds a session-bound client and Rust APIs for storage operations. The Rust SDK adds clients for the job queue and Model Gateway. Apps can track the current job lease and read model policy through typed APIs. Get started in Settings guides personal and organization setup and offers shortcuts to the apps available in the current session. Settings can turn on System Files access through a LAN IP. AnOS provisions TLS for the dedicated administration port and shows the CA fingerprint for client verification."
+          }
+        },
+        {
+          "version": "3.2.1",
+          "sequence": 1796036446,
+          "kind": "ui",
+          "channel": "stable",
+          "file": "settings-ui-3.2.1.anospkg",
+          "size": 618496,
+          "sha256": "6fc61499402a30c8900adb27d36cec428db9293f884d2d7d314f704e87882e82",
+          "minAnOS": "3.5.0",
+          "releaseNotes": {
+            "vi": "Sysadmin mở Tệp hệ thống từ ứng dụng Tệp và xác thực lại trên địa chỉ AnOS đang dùng. Bỏ mục cấu hình địa chỉ LAN riêng khỏi Cài đặt.",
+            "en": "System Admins open System Files from Files and reauthenticate on their existing AnOS address. Settings no longer asks for a separate LAN address."
           }
         }
       ]
