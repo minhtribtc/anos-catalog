@@ -1,9 +1,9 @@
 {
   "formatVersion": 1,
   "catalogId": "anos.official",
-  "sequence": 11,
-  "generatedAt": "2026-11-30T11:02:49Z",
-  "expiresAt": "2026-12-30T11:02:49Z",
+  "sequence": 12,
+  "generatedAt": "2026-11-30T13:20:51Z",
+  "expiresAt": "2026-12-30T13:20:51Z",
   "releases": [
     {
       "version": "2.2.0",
@@ -133,6 +133,19 @@
       "releaseNotes": {
         "vi": "Sysadmin mở Tệp hệ thống từ ứng dụng Tệp và xác thực lại trên địa chỉ AnOS đang dùng. Bỏ mục cấu hình địa chỉ LAN riêng khỏi Cài đặt.",
         "en": "System Admins open System Files from Files and reauthenticate on their existing AnOS address. Settings no longer asks for a separate LAN address."
+      }
+    },
+    {
+      "version": "3.5.1",
+      "channel": "stable",
+      "minFrom": "2.4.0",
+      "size": 12831512,
+      "sha256": "aa59de843d9d35ec894899cdbb913fbd2f9bad4048e297a3192b9679ea000362",
+      "file": "anos_3.5.1_amd64.deb",
+      "publishedAt": "2026-11-30T13:20:51Z",
+      "releaseNotes": {
+        "vi": "Tệp hệ thống có menu chuột phải trên từng mục và vùng trống trong ứng dụng Tệp. Gỡ trang Tệp hệ thống riêng và lệnh mở trang ấy từ Desktop.",
+        "en": "System Files has context menus on entries and empty space in Files. The separate System Files page and its Desktop launcher have been removed."
       }
     }
   ]
