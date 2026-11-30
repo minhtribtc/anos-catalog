@@ -1,9 +1,9 @@
 {
   "formatVersion": 1,
   "catalogId": "anos.official",
-  "sequence": 69,
-  "generatedAt": "2026-11-30T14:36:07Z",
-  "expiresAt": "2026-12-30T14:36:07Z",
+  "sequence": 70,
+  "generatedAt": "2026-11-30T14:37:49Z",
+  "expiresAt": "2026-12-30T14:37:49Z",
   "publishers": [
     {
       "keyId": "82b6e931e888fc41",
@@ -999,6 +999,20 @@
           "releaseNotes": {
             "vi": "Sysadmin mở Tệp hệ thống từ ứng dụng Tệp và xác thực lại trên địa chỉ AnOS đang dùng. Bỏ mục cấu hình địa chỉ LAN riêng khỏi Cài đặt.",
             "en": "System Admins open System Files from Files and reauthenticate on their existing AnOS address. Settings no longer asks for a separate LAN address."
+          }
+        },
+        {
+          "version": "3.3.0",
+          "sequence": 1796049458,
+          "kind": "ui",
+          "channel": "stable",
+          "file": "settings-ui-3.3.0.anospkg",
+          "size": 621056,
+          "sha256": "2d979d5fb8b8e006e8dab0d8fffcdb4af01e80d895e9ed3602da6b30c0e0af6a",
+          "minAnOS": "3.6.0",
+          "releaseNotes": {
+            "vi": "Khay Thông báo dùng quy tắc chuyển động chung của Design System và tắt dịch chuyển khi người dùng chọn Giảm chuyển động. Khay Thông báo tự co theo nội dung, có ba vị trí và năm hiệu ứng mở. Yêu cầu chờ duyệt mở thẳng đến màn hình xử lý, còn các mốc của cùng lần cập nhật được gộp lại.",
+            "en": "The notification drawer uses the Design System motion rules and disables translation when reduced motion is requested. The notification drawer sizes to its contents and offers three placements and five opening animations. Pending requests open the review screen, and steps of the same update are grouped."
           }
         }
       ]
