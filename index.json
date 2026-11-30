@@ -1,9 +1,9 @@
 {
   "formatVersion": 1,
   "catalogId": "anos.official",
-  "sequence": 62,
-  "generatedAt": "2026-11-30T10:40:10Z",
-  "expiresAt": "2026-12-30T10:40:10Z",
+  "sequence": 63,
+  "generatedAt": "2026-11-30T10:59:19Z",
+  "expiresAt": "2026-12-30T10:59:19Z",
   "publishers": [
     {
       "keyId": "82b6e931e888fc41",
@@ -413,6 +413,20 @@
           }
         },
         {
+          "version": "2.3.4",
+          "sequence": 1796036271,
+          "kind": "backend",
+          "channel": "stable",
+          "file": "files-backend-2.3.4.anospkg",
+          "size": 9798656,
+          "sha256": "491332f89b9ea0056e169d38b8c9190d94c19451d82814420dd6cd62dd4a3721",
+          "minAnOS": "3.5.0",
+          "releaseNotes": {
+            "vi": "Sysadmin mở Tệp hệ thống từ ứng dụng Tệp và xác thực lại trên địa chỉ AnOS đang dùng. Bỏ mục cấu hình địa chỉ LAN riêng khỏi Cài đặt.",
+            "en": "System Admins open System Files from Files and reauthenticate on their existing AnOS address. Settings no longer asks for a separate LAN address."
+          }
+        },
+        {
           "version": "1.0.0",
           "sequence": 1795530976,
           "kind": "ui",
@@ -550,6 +564,20 @@
           "releaseNotes": {
             "vi": "Công cụ viết app có mẫu React và Vue, hỗ trợ đóng gói PDF.js và xuất kết quả kiểm gói dưới dạng JSON. Bộ SDK dùng chung bổ sung client theo ngữ cảnh phiên và API Rust cho thao tác lưu trữ. SDK Rust có client cho hàng đợi công việc và Model Gateway. App có thể theo dõi quyền xử lý công việc và đọc chính sách mô hình qua API có kiểu. Tệp cập nhật trạng thái Tệp hệ thống khi quản trị viên quay lại cửa sổ. Nếu đang tắt, mục này chỉ đường tới công tắc trong Cài đặt. System Admin mới chưa có tổ chức vẫn mở được mục Tệp hệ thống. Tệp hiển thị trạng thái chưa có thư mục cá nhân và Core không cấp dung lượng riêng khi mở ứng dụng.",
             "en": "The author tools add React and Vue templates, PDF.js asset packaging and JSON package validation. The shared SDK adds a session-bound client and Rust APIs for storage operations. The Rust SDK adds clients for the job queue and Model Gateway. Apps can track the current job lease and read model policy through typed APIs. Files refreshes System Files when an administrator returns and points to the switch in Settings. A new System Admin without an organization can reach System Files, sees the no-home state, and receives no personal quota on opening Files."
+          }
+        },
+        {
+          "version": "2.3.4",
+          "sequence": 1796036271,
+          "kind": "ui",
+          "channel": "stable",
+          "file": "files-ui-2.3.4.anospkg",
+          "size": 444416,
+          "sha256": "051fbc0a08dfd8ad2568bc0609223165caf34ad4f1d5ff32ddb19909672dbe43",
+          "minAnOS": "3.5.0",
+          "releaseNotes": {
+            "vi": "Sysadmin mở Tệp hệ thống từ ứng dụng Tệp và xác thực lại trên địa chỉ AnOS đang dùng. Bỏ mục cấu hình địa chỉ LAN riêng khỏi Cài đặt.",
+            "en": "System Admins open System Files from Files and reauthenticate on their existing AnOS address. Settings no longer asks for a separate LAN address."
           }
         }
       ]
