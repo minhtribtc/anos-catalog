@@ -1,9 +1,9 @@
 {
   "formatVersion": 1,
   "catalogId": "anos.official",
-  "sequence": 61,
-  "generatedAt": "2026-11-30T09:58:40Z",
-  "expiresAt": "2026-12-30T09:58:40Z",
+  "sequence": 62,
+  "generatedAt": "2026-11-30T10:40:10Z",
+  "expiresAt": "2026-12-30T10:40:10Z",
   "publishers": [
     {
       "keyId": "82b6e931e888fc41",
@@ -976,6 +976,20 @@
           "releaseNotes": {
             "vi": "Gói của app khai báo khả năng và vai trò nó dùng; cần AnOS 2.3 trở lên. Giao diện chung (màu, skin, font, icon, kiểu nút) giờ là gói UI kit riêng, tải lúc chạy từ `/ui-kit/v1/`: phát hành UI kit một lần là mọi app và Desktop đổi theo, không cần dựng lại app. Khi chưa có gói UI kit, AnOS dùng bản dự phòng đi kèm.",
             "en": "The app's packages declare the capabilities and roles it uses; it needs AnOS 2.3 or later. The shared look (colours, skins, fonts, icons, button styles) is now its own UI kit package, loaded at run time from `/ui-kit/v1/`: one UI kit release restyles every app and the Desktop without rebuilding them. Without a UI kit package AnOS uses the copy it ships with."
+          }
+        },
+        {
+          "version": "2.1.1",
+          "sequence": 1796035200,
+          "kind": "ui",
+          "channel": "stable",
+          "file": "storage-ui-2.1.1.anospkg",
+          "size": 353280,
+          "sha256": "84757c7ac4d05eb8ab6cfb9cdc1611295e8f250e717df456f31a882b12523690",
+          "minAnOS": "2.3.0",
+          "releaseNotes": {
+            "vi": "Công cụ viết app có mẫu React và Vue, hỗ trợ đóng gói PDF.js và xuất kết quả kiểm gói dưới dạng JSON. Bộ SDK dùng chung bổ sung client theo ngữ cảnh phiên và API Rust cho thao tác lưu trữ. SDK Rust có client cho hàng đợi công việc và Model Gateway. App có thể theo dõi quyền xử lý công việc và đọc chính sách mô hình qua API có kiểu. Hiển thị thông báo tiếng Việt và tiếng Anh khi ứng dụng chưa được bật lưu trữ theo tổ chức hoặc vùng tệp đính kèm đã tồn tại.",
+            "en": "The author tools add React and Vue templates, PDF.js asset packaging and JSON package validation. The shared SDK adds a session-bound client and Rust APIs for storage operations. The Rust SDK adds clients for the job queue and Model Gateway. Apps can track the current job lease and read model policy through typed APIs. Hiển thị thông báo tiếng Việt và tiếng Anh khi ứng dụng chưa được bật lưu trữ theo tổ chức hoặc vùng tệp đính kèm đã tồn tại."
           }
         }
       ]
