@@ -1,9 +1,9 @@
 {
   "formatVersion": 1,
   "catalogId": "anos.official",
-  "sequence": 78,
-  "generatedAt": "2026-11-30T15:18:17Z",
-  "expiresAt": "2026-12-30T15:18:17Z",
+  "sequence": 79,
+  "generatedAt": "2026-11-30T17:16:21Z",
+  "expiresAt": "2026-12-30T17:16:21Z",
   "publishers": [
     {
       "keyId": "82b6e931e888fc41",
@@ -1495,6 +1495,20 @@
           "releaseNotes": {
             "vi": "Khay thông báo và ứng dụng Thông báo dùng chung danh sách yêu cầu chờ duyệt.",
             "en": "The notification drawer and the Notifications app use the same list of pending requests."
+          }
+        },
+        {
+          "version": "3.4.2",
+          "sequence": 1796058937,
+          "kind": "ui",
+          "channel": "stable",
+          "file": "desktop-ui-3.4.2.anospkg",
+          "size": 662528,
+          "sha256": "ad3cc93344771183400527c0e7683c79c7ed55e99b2daa43726f8c409705d412",
+          "minAnOS": "3.7.1",
+          "releaseNotes": {
+            "vi": "Khay Thông báo bám sát mẫu với biểu tượng nguồn có nền màu, nhãn phê duyệt nổi bật và khoảng trống rõ phía trên Dock. Khay trượt vào từ ngoài cạnh màn hình đã chọn. Gộp lại lịch sử cập nhật đã ghi từ phiên bản cũ khi dữ liệu có mã lần chạy hợp lệ.",
+            "en": "Match the notification drawer reference with tinted source icons, a distinct review label and more space above the Dock. Slides start outside the selected screen edge. Restore grouping for older update notices when the stored data identifies the run."
           }
         }
       ]
