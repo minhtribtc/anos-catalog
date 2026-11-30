@@ -1,9 +1,9 @@
 {
   "formatVersion": 1,
   "catalogId": "anos.official",
-  "sequence": 77,
-  "generatedAt": "2026-11-30T15:12:22Z",
-  "expiresAt": "2026-12-30T15:12:22Z",
+  "sequence": 78,
+  "generatedAt": "2026-11-30T15:18:17Z",
+  "expiresAt": "2026-12-30T15:18:17Z",
   "publishers": [
     {
       "keyId": "82b6e931e888fc41",
@@ -1559,6 +1559,20 @@
           }
         },
         {
+          "version": "0.1.5",
+          "sequence": 6,
+          "kind": "backend",
+          "channel": "stable",
+          "file": "vncd-pro-backend-0.1.5.anospkg",
+          "size": 41595904,
+          "sha256": "a04295af52071064d894b30ab6b87482c9d647b812a8c0dcd6eb484888df9808",
+          "minAnOS": "3.7.0",
+          "releaseNotes": {
+            "vi": "Chuyển tệp hồ sơ cũ đã được phê duyệt vào kho của tổ chức, có thể tiếp tục sau gián đoạn và giữ tệp nguồn.",
+            "en": "Move approved legacy project attachments into organization storage, with resumable transfers and retained originals."
+          }
+        },
+        {
           "version": "0.1.2",
           "sequence": 3,
           "kind": "ui",
@@ -1598,6 +1612,20 @@
           "releaseNotes": {
             "vi": "Hồ sơ mới có thể lưu tệp trong kho tổ chức và cấp hoặc thu hồi quyền theo từng thành viên.",
             "en": "New projects can store attachments in organization storage and grant or revoke access by project member."
+          }
+        },
+        {
+          "version": "0.1.5",
+          "sequence": 6,
+          "kind": "ui",
+          "channel": "stable",
+          "file": "vncd-pro-ui-0.1.5.anospkg",
+          "size": 5015552,
+          "sha256": "c566ebda69f856f89b2b8b49a9ccdaa5b5b149a8c106ddaf1c6515cfa2fb0c2b",
+          "minAnOS": "3.7.0",
+          "releaseNotes": {
+            "vi": "Chuyển tệp hồ sơ cũ đã được phê duyệt vào kho của tổ chức, có thể tiếp tục sau gián đoạn và giữ tệp nguồn.",
+            "en": "Move approved legacy project attachments into organization storage, with resumable transfers and retained originals."
           }
         }
       ]
