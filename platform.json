@@ -1,9 +1,9 @@
 {
   "formatVersion": 1,
   "catalogId": "anos.official",
-  "sequence": 14,
-  "generatedAt": "2026-11-30T14:57:19Z",
-  "expiresAt": "2026-12-30T14:57:19Z",
+  "sequence": 15,
+  "generatedAt": "2026-11-30T17:18:56Z",
+  "expiresAt": "2026-12-30T17:18:56Z",
   "releases": [
     {
       "version": "2.2.0",
@@ -172,6 +172,19 @@
       "releaseNotes": {
         "vi": "Cho phép khôi phục offline gói của nhà phát hành đã đăng ký trong catalog khi có bằng chứng ký hợp lệ trong bản sao lưu. Chủ home Files cũ có thể xác nhận chuyển kho tệp vào một tổ chức do quản trị viên chọn. AnOS kiểm kê, giữ bản phục hồi và giữ quyền truy cập cho chủ home trong tổ chức đã chọn. Khay thông báo và ứng dụng Thông báo dùng chung danh sách yêu cầu chờ duyệt. Cho phép quản trị viên trực tiếp của tổ chức chốt hủy một quyết định bổ nhiệm quản trị hồ sơ khi lần gọi trước chưa rõ kết quả.",
         "en": "Restore packages from catalog-registered publishers offline when the backup contains valid signed catalog evidence. Owners of legacy Files homes can approve a transfer into an organization selected by an administrator. AnOS verifies the files, retains a recovery copy, and limits access to the owner in the selected organization. The notification drawer and the Notifications app use the same list of pending requests. Direct organization administrators can record cancellation of a manager reassignment after an uncertain response."
+      }
+    },
+    {
+      "version": "3.7.1",
+      "channel": "stable",
+      "minFrom": "2.4.0",
+      "size": 12997648,
+      "sha256": "664dfd341b6bbb3ffb24b16088efce7c30bdbdf5d2d7204af20bb0537b807408",
+      "file": "anos_3.7.1_amd64.deb",
+      "publishedAt": "2026-11-30T17:18:55Z",
+      "releaseNotes": {
+        "vi": "Khay Thông báo bám sát mẫu với biểu tượng nguồn có nền màu, nhãn phê duyệt nổi bật và khoảng trống rõ phía trên Dock. Khay trượt vào từ ngoài cạnh màn hình đã chọn. Gộp lại lịch sử cập nhật đã ghi từ phiên bản cũ khi dữ liệu có mã lần chạy hợp lệ.",
+        "en": "Match the notification drawer reference with tinted source icons, a distinct review label and more space above the Dock. Slides start outside the selected screen edge. Restore grouping for older update notices when the stored data identifies the run."
       }
     }
   ]
