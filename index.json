@@ -1,9 +1,9 @@
 {
   "formatVersion": 1,
   "catalogId": "anos.official",
-  "sequence": 67,
-  "generatedAt": "2026-11-30T13:17:55Z",
-  "expiresAt": "2026-12-30T13:17:55Z",
+  "sequence": 68,
+  "generatedAt": "2026-11-30T14:33:53Z",
+  "expiresAt": "2026-12-30T14:33:53Z",
   "publishers": [
     {
       "keyId": "82b6e931e888fc41",
@@ -1210,6 +1210,20 @@
           "releaseNotes": {
             "vi": "Giao diện chung (màu, skin, font, icon, kiểu nút) giờ là gói UI kit riêng, tải lúc chạy từ `/ui-kit/v1/`: phát hành UI kit một lần là mọi app và Desktop đổi theo, không cần dựng lại app. Khi chưa có gói UI kit, AnOS dùng bản dự phòng đi kèm.",
             "en": "The shared look (colours, skins, fonts, icons, button styles) is now its own UI kit package, loaded at run time from `/ui-kit/v1/`: one UI kit release restyles every app and the Desktop without rebuilding them. Without a UI kit package AnOS uses the copy it ships with."
+          }
+        },
+        {
+          "version": "2.0.1",
+          "sequence": 1796049230,
+          "kind": "ui",
+          "channel": "stable",
+          "file": "uikit-ui-2.0.1.anospkg",
+          "size": 928768,
+          "sha256": "5bb4c1899424be7a30c04ce7bad2e5983c3f7069c33571521cd4455228db8fbf",
+          "minAnOS": "2.3.0",
+          "releaseNotes": {
+            "vi": "Công cụ viết app có mẫu React và Vue, hỗ trợ đóng gói PDF.js và xuất kết quả kiểm gói dưới dạng JSON. Bộ SDK dùng chung bổ sung client theo ngữ cảnh phiên và API Rust cho thao tác lưu trữ. Khay Thông báo dùng quy tắc chuyển động chung của Design System và tắt dịch chuyển khi người dùng chọn Giảm chuyển động. SDK Rust có client cho hàng đợi công việc và Model Gateway. App có thể theo dõi quyền xử lý công việc và đọc chính sách mô hình qua API có kiểu.",
+            "en": "The author tools add React and Vue templates, PDF.js asset packaging and JSON package validation. The shared SDK adds a session-bound client and Rust APIs for storage operations. The notification drawer uses the Design System motion rules and disables translation when reduced motion is requested. The Rust SDK adds clients for the job queue and Model Gateway. Apps can track the current job lease and read model policy through typed APIs."
           }
         }
       ]
