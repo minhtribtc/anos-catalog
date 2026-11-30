@@ -1,9 +1,9 @@
 {
   "formatVersion": 1,
   "catalogId": "anos.official",
-  "sequence": 81,
-  "generatedAt": "2026-11-30T19:02:45Z",
-  "expiresAt": "2026-12-30T19:02:45Z",
+  "sequence": 82,
+  "generatedAt": "2026-11-30T20:18:10Z",
+  "expiresAt": "2026-12-30T20:18:10Z",
   "publishers": [
     {
       "keyId": "82b6e931e888fc41",
@@ -469,6 +469,20 @@
           }
         },
         {
+          "version": "2.4.1",
+          "sequence": 1796069812,
+          "kind": "backend",
+          "channel": "stable",
+          "file": "files-backend-2.4.1.anospkg",
+          "size": 9799168,
+          "sha256": "7fa071b51f14cd849ed817b8be0306199a637fccd23b215084ed20f18d332771",
+          "minAnOS": "3.8.0",
+          "releaseNotes": {
+            "vi": "Tệp chỉ mở thư mục cá nhân và hiện dung lượng của tổ chức đang chọn khi đã được cấp. Chủ tệp cũ vẫn phê duyệt việc chuyển ngay trong tổ chức đích.",
+            "en": "Files shows the personal folder and quota of the selected organization once assigned. The owner of legacy files can still approve their transfer from the destination organization."
+          }
+        },
+        {
           "version": "1.0.0",
           "sequence": 1795530976,
           "kind": "ui",
@@ -662,6 +676,20 @@
           "releaseNotes": {
             "vi": "Quản trị viên chọn tổ chức đích, xem trước và xác nhận chuyển thư mục Files cũ. Chủ thư mục xem và phê duyệt đúng yêu cầu trong Files. Khay Thông báo dùng quy tắc chuyển động chung của Design System và tắt dịch chuyển khi người dùng chọn Giảm chuyển động. Chuẩn hóa định dạng mã Rust dùng chung để kiểm tra định dạng chạy qua. Hành vi ứng dụng giữ nguyên. Tệp hệ thống thêm nhãn trợ năng cho biểu mẫu mở khóa và nhập đường dẫn.",
             "en": "Administrators choose, preview and confirm an organization as the destination for a legacy Files home. The owner reviews and approves that specific request in Files. The notification drawer uses the Design System motion rules and disables translation when reduced motion is requested. Apply the shared Rust source formatting required by the formatter. Application behavior is unchanged. System Files labels the unlock and path forms for assistive technology."
+          }
+        },
+        {
+          "version": "2.4.1",
+          "sequence": 1796069812,
+          "kind": "ui",
+          "channel": "stable",
+          "file": "files-ui-2.4.1.anospkg",
+          "size": 483840,
+          "sha256": "31cf7410b62230f87e238f22d31492938e67dcc2a034dec8e96fbe0622f9e17d",
+          "minAnOS": "3.8.0",
+          "releaseNotes": {
+            "vi": "Tệp chỉ mở thư mục cá nhân và hiện dung lượng của tổ chức đang chọn khi đã được cấp. Chủ tệp cũ vẫn phê duyệt việc chuyển ngay trong tổ chức đích.",
+            "en": "Files shows the personal folder and quota of the selected organization once assigned. The owner of legacy files can still approve their transfer from the destination organization."
           }
         }
       ]
