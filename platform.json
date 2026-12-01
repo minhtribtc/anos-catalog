@@ -1,9 +1,9 @@
 {
   "formatVersion": 1,
   "catalogId": "anos.official",
-  "sequence": 18,
-  "generatedAt": "2026-12-01T08:10:57Z",
-  "expiresAt": "2026-12-31T08:10:57Z",
+  "sequence": 19,
+  "generatedAt": "2026-12-01T15:58:19Z",
+  "expiresAt": "2026-12-31T15:58:19Z",
   "releases": [
     {
       "version": "2.2.0",
@@ -224,6 +224,19 @@
       "releaseNotes": {
         "vi": "Trung tâm tài khoản có mục quản lý ứng dụng OIDC thí điểm và cho phép người dùng xem, thu hồi quyền đã đồng ý cấp.",
         "en": "Account Center adds management for pilot OIDC apps and lets users review and revoke their consent."
+      }
+    },
+    {
+      "version": "3.9.1",
+      "channel": "stable",
+      "minFrom": "2.4.0",
+      "size": 13233724,
+      "sha256": "5d9cf28d4fbeb7b9754deb30555f17b12a04b7ae101bedb4a2dc86054e2e6703",
+      "file": "anos_3.9.1_amd64.deb",
+      "publishedAt": "2026-12-01T15:58:19Z",
+      "releaseNotes": {
+        "vi": "Lưu trữ tạo Shared Folder và Home đã gắn với Files qua Host Agent, xử lý yêu cầu xóa Home mới sau khi xác nhận, giữ bản nháp khi thử lại và tạm đóng Đo lại Home để bảo toàn sổ quota.",
+        "en": "Storage provisions Shared Folders and bound Files homes through the Host Agent, processes newly confirmed Home removals, preserves drafts when retrying, and suspends Home remeasurement while preserving ledger usage."
       }
     }
   ]
