@@ -1,9 +1,9 @@
 {
   "formatVersion": 1,
   "catalogId": "anos.official",
-  "sequence": 85,
-  "generatedAt": "2026-12-01T08:14:30Z",
-  "expiresAt": "2026-12-31T08:14:30Z",
+  "sequence": 86,
+  "generatedAt": "2026-12-01T09:38:47Z",
+  "expiresAt": "2026-12-31T09:38:47Z",
   "publishers": [
     {
       "keyId": "82b6e931e888fc41",
@@ -1153,6 +1153,20 @@
           "releaseNotes": {
             "vi": "Cài đặt giải thích quyền duyệt yêu cầu dung lượng theo tổ chức.",
             "en": "Settings explains who can review an organization's storage quota requests."
+          }
+        },
+        {
+          "version": "3.3.3",
+          "sequence": 1796117917,
+          "kind": "ui",
+          "channel": "stable",
+          "file": "settings-ui-3.3.3.anospkg",
+          "size": 627712,
+          "sha256": "668ddf62553bc6a22e885ba96866513960615add034b7706416cf278268d0282",
+          "minAnOS": "3.8.0",
+          "releaseNotes": {
+            "vi": "Sửa lỗi xuất hiện thêm thanh cuộn ở Giao diện và Cập nhật hệ thống khi cửa sổ Cài đặt thấp.",
+            "en": "Fixed an extra scrollbar in Appearance and System Update when the Settings window is short."
           }
         }
       ]
