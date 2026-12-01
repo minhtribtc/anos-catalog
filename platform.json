@@ -1,9 +1,9 @@
 {
   "formatVersion": 1,
   "catalogId": "anos.official",
-  "sequence": 17,
-  "generatedAt": "2026-11-30T20:13:48Z",
-  "expiresAt": "2026-12-30T20:13:48Z",
+  "sequence": 18,
+  "generatedAt": "2026-12-01T08:10:57Z",
+  "expiresAt": "2026-12-31T08:10:57Z",
   "releases": [
     {
       "version": "2.2.0",
@@ -211,6 +211,19 @@
       "releaseNotes": {
         "vi": "Chỉ mở thư mục cá nhân trong tổ chức đã cấp home. Giữ dữ liệu cũ để chuyển vào tổ chức sau phê duyệt.",
         "en": "Open personal Files homes only in the organization that assigned them. Retain legacy data for approved transfer into an organization."
+      }
+    },
+    {
+      "version": "3.9.0",
+      "channel": "stable",
+      "minFrom": "2.4.0",
+      "size": 13148436,
+      "sha256": "dc8780783b37c56a968dbd0f3e183d40af5e5a645343dc3007dcc9187b949ff1",
+      "file": "anos_3.9.0_amd64.deb",
+      "publishedAt": "2026-12-01T08:10:56Z",
+      "releaseNotes": {
+        "vi": "Trung tâm tài khoản có mục quản lý ứng dụng OIDC thí điểm và cho phép người dùng xem, thu hồi quyền đã đồng ý cấp.",
+        "en": "Account Center adds management for pilot OIDC apps and lets users review and revoke their consent."
       }
     }
   ]
