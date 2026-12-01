@@ -1,9 +1,9 @@
 {
   "formatVersion": 1,
   "catalogId": "anos.official",
-  "sequence": 86,
-  "generatedAt": "2026-12-01T09:38:47Z",
-  "expiresAt": "2026-12-31T09:38:47Z",
+  "sequence": 87,
+  "generatedAt": "2026-12-01T16:02:42Z",
+  "expiresAt": "2026-12-31T16:02:42Z",
   "publishers": [
     {
       "keyId": "82b6e931e888fc41",
@@ -1284,6 +1284,20 @@
           "releaseNotes": {
             "vi": "Lưu trữ hiển thị hạn mức theo tổ chức và tập trung việc chuyển dữ liệu cũ vào khu vực duyệt riêng.",
             "en": "Storage shows organization quotas and gives retained legacy data a dedicated migration area."
+          }
+        },
+        {
+          "version": "2.2.2",
+          "sequence": 1796140952,
+          "kind": "ui",
+          "channel": "stable",
+          "file": "storage-ui-2.2.2.anospkg",
+          "size": 363520,
+          "sha256": "1b292671bdfbb9435163fac1a3561d11e866e7c2034c6c2bdf397d4496db4bb4",
+          "minAnOS": "3.9.1",
+          "releaseNotes": {
+            "vi": "Lưu trữ tạo Shared Folder và Home đã gắn với Files qua Host Agent, xử lý yêu cầu xóa Home mới sau khi xác nhận, giữ bản nháp khi thử lại và tạm đóng Đo lại Home để bảo toàn sổ quota.",
+            "en": "Storage provisions Shared Folders and bound Files homes through the Host Agent, processes newly confirmed Home removals, preserves drafts when retrying, and suspends Home remeasurement while preserving ledger usage."
           }
         }
       ]
