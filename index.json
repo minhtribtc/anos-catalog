@@ -1,9 +1,9 @@
 {
   "formatVersion": 1,
   "catalogId": "anos.official",
-  "sequence": 87,
-  "generatedAt": "2026-12-01T16:02:42Z",
-  "expiresAt": "2026-12-31T16:02:42Z",
+  "sequence": 88,
+  "generatedAt": "2026-12-02T15:00:13Z",
+  "expiresAt": "2027-01-01T15:00:13Z",
   "publishers": [
     {
       "keyId": "82b6e931e888fc41",
@@ -1713,6 +1713,20 @@
           }
         },
         {
+          "version": "3.0.11",
+          "sequence": 7,
+          "kind": "backend",
+          "channel": "stable",
+          "file": "vncd-pro-backend-3.0.11.anospkg",
+          "size": 55408128,
+          "sha256": "c71cc7a48e647d4eff851392762a4536aa30c89c56e783210a9ec66faba03a41",
+          "minAnOS": "3.10.0",
+          "releaseNotes": {
+            "vi": "Thêm cộng tác, cổng khách, rà tách BOQ và đối chiếu qua AI. Giữ lịch sử xuất Excel và hỗ trợ nhập dữ liệu VNCD Pro từ WSL.",
+            "en": "Adds collaboration, guest access, AI-assisted BOQ splitting and evidence review, Excel export history, and import from VNCD Pro on WSL."
+          }
+        },
+        {
           "version": "0.1.2",
           "sequence": 3,
           "kind": "ui",
@@ -1766,6 +1780,20 @@
           "releaseNotes": {
             "vi": "Chuyển tệp hồ sơ cũ đã được phê duyệt vào kho của tổ chức, có thể tiếp tục sau gián đoạn và giữ tệp nguồn.",
             "en": "Move approved legacy project attachments into organization storage, with resumable transfers and retained originals."
+          }
+        },
+        {
+          "version": "3.0.11",
+          "sequence": 7,
+          "kind": "ui",
+          "channel": "stable",
+          "file": "vncd-pro-ui-3.0.11.anospkg",
+          "size": 9612288,
+          "sha256": "bc6338d2bdd24bf59381478879cf929f895982a293c8f7d5e3a2423103986b84",
+          "minAnOS": "3.10.0",
+          "releaseNotes": {
+            "vi": "Thêm cộng tác, cổng khách, rà tách BOQ và đối chiếu qua AI. Giữ lịch sử xuất Excel và hỗ trợ nhập dữ liệu VNCD Pro từ WSL.",
+            "en": "Adds collaboration, guest access, AI-assisted BOQ splitting and evidence review, Excel export history, and import from VNCD Pro on WSL."
           }
         }
       ]
