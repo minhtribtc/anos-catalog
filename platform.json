@@ -1,9 +1,9 @@
 {
   "formatVersion": 1,
   "catalogId": "anos.official",
-  "sequence": 19,
-  "generatedAt": "2026-12-01T15:58:19Z",
-  "expiresAt": "2026-12-31T15:58:19Z",
+  "sequence": 20,
+  "generatedAt": "2026-12-02T07:28:08Z",
+  "expiresAt": "2027-01-01T07:28:08Z",
   "releases": [
     {
       "version": "2.2.0",
@@ -237,6 +237,19 @@
       "releaseNotes": {
         "vi": "Lưu trữ tạo Shared Folder và Home đã gắn với Files qua Host Agent, xử lý yêu cầu xóa Home mới sau khi xác nhận, giữ bản nháp khi thử lại và tạm đóng Đo lại Home để bảo toàn sổ quota.",
         "en": "Storage provisions Shared Folders and bound Files homes through the Host Agent, processes newly confirmed Home removals, preserves drafts when retrying, and suspends Home remeasurement while preserving ledger usage."
+      }
+    },
+    {
+      "version": "3.10.0",
+      "channel": "stable",
+      "minFrom": "3.9.0",
+      "size": 13382544,
+      "sha256": "a9b367bd89427e3fc294fb300c2be102c5ef67d9056f47ad0dfa6ed6c292250a",
+      "file": "anos_3.10.0_amd64.deb",
+      "publishedAt": "2026-12-02T07:28:08Z",
+      "releaseNotes": {
+        "vi": "Ứng dụng được cấp quyền có thể chia sẻ bản chụp và tệp đã ghim cho khách qua địa chỉ HTTPS riêng. Ứng dụng có thể cách ly và khôi phục tệp tổ chức. Xóa hẳn sau khi xác minh bản sao lưu sẽ quyết toán dung lượng của tệp. Ứng dụng được cấp quyền có thể xác minh vai trò thành viên trực tiếp của người dùng trong tổ chức đang chọn. Cổng AI hỗ trợ nhiều kết nối được quản trị, ảnh và PDF trên model tương thích, và giới hạn thời gian riêng cho từng kết nối.",
+        "en": "Approved apps can share snapshots and pinned documents with guests on a dedicated HTTPS origin. Apps can quarantine and restore organization files. Permanent deletion settles quota after backup verification. Approved apps can verify the current user's direct role in the selected organization. Model Gateway supports multiple managed connections, images and PDFs on compatible models, and per-connection deadlines."
       }
     }
   ]
