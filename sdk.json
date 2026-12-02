@@ -1,9 +1,9 @@
 {
   "formatVersion": 1,
   "catalogId": "anos.official",
-  "sequence": 6,
-  "generatedAt": "2026-11-30T09:54:48Z",
-  "expiresAt": "2026-12-30T09:54:48Z",
+  "sequence": 7,
+  "generatedAt": "2026-12-02T07:21:29Z",
+  "expiresAt": "2027-01-01T07:21:29Z",
   "releases": [
     {
       "version": "0.1.0",
@@ -302,6 +302,66 @@
           "file": "anos-shared-types-0.4.0.tgz",
           "size": 13960,
           "sha256": "186a812e7ab73856b776c27e75d8d4b714e180d1eeb870c9ed1f312e458fea13"
+        }
+      ]
+    },
+    {
+      "version": "0.5.0",
+      "channel": "stable",
+      "commit": "811361673394c6cb33388aae08f92c6702ce21ad",
+      "publishedAt": "2026-12-02T07:21:29Z",
+      "releaseNotes": {
+        "vi": "SDK ứng dụng AnOS 0.5.0 bổ sung các hợp đồng khách, vai trò tổ chức, vòng đời kho và Cổng AI. Điều khoản đi kèm cho phép phân phối ứng dụng nhúng SDK.",
+        "en": "AnOS app SDK 0.5.0 expands guest, organization role, storage lifecycle and model gateway contracts. The bundled terms permit distributing apps incorporating the SDK."
+      },
+      "files": [
+        {
+          "kind": "rust",
+          "name": "anos-app-sdk",
+          "version": "0.5.0",
+          "file": "anos-app-sdk-0.5.0.tar.gz",
+          "size": 37000,
+          "sha256": "397725f30044002e2bade768c3be1720b5ff1e7b2eb2b0cb0f1338714c8fb25d"
+        },
+        {
+          "kind": "npm",
+          "name": "@anos/sdk",
+          "version": "0.5.0",
+          "file": "anos-sdk-0.5.0.tgz",
+          "size": 32664,
+          "sha256": "b114c6c913223f4789ee005e70bda5775bcc2def9da46b87a59ddd5df1765222"
+        },
+        {
+          "kind": "npm",
+          "name": "@anos/i18n",
+          "version": "0.5.0",
+          "file": "anos-i18n-0.5.0.tgz",
+          "size": 3154,
+          "sha256": "0c9150904f6da5b91890fc7f911fd91e5416960dbdc2ecfb43fa6823dc7a30a2"
+        },
+        {
+          "kind": "npm",
+          "name": "@anos/design-system",
+          "version": "0.5.0",
+          "file": "anos-design-system-0.5.0.tgz",
+          "size": 769901,
+          "sha256": "e7be8f38045ad683bdd5ea9bf3d71b0f81d09c2aebfcc8838a241ad31537e03a"
+        },
+        {
+          "kind": "npm",
+          "name": "@anos/api-client",
+          "version": "0.5.0",
+          "file": "anos-api-client-0.5.0.tgz",
+          "size": 16340,
+          "sha256": "e123d83e6da6e041e17e94a8b28dd8d1226fdfd3e0a73d412916b1770ca555fb"
+        },
+        {
+          "kind": "npm",
+          "name": "@anos/shared-types",
+          "version": "0.5.0",
+          "file": "anos-shared-types-0.5.0.tgz",
+          "size": 13958,
+          "sha256": "c4831c134e7c8d9283efb507d4e0226f69783f434bbceee62cc79dd7ddd3df4e"
         }
       ]
     }
