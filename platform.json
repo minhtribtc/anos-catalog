@@ -1,9 +1,9 @@
 {
   "formatVersion": 1,
   "catalogId": "anos.official",
-  "sequence": 20,
-  "generatedAt": "2026-12-02T07:28:08Z",
-  "expiresAt": "2027-01-01T07:28:08Z",
+  "sequence": 21,
+  "generatedAt": "2026-12-13T07:31:57Z",
+  "expiresAt": "2027-01-12T07:31:57Z",
   "releases": [
     {
       "version": "2.2.0",
