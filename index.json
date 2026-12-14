@@ -1,9 +1,9 @@
 {
   "formatVersion": 1,
   "catalogId": "anos.official",
-  "sequence": 89,
-  "generatedAt": "2026-12-13T07:31:52Z",
-  "expiresAt": "2027-01-12T07:31:52Z",
+  "sequence": 90,
+  "generatedAt": "2026-12-14T06:17:11Z",
+  "expiresAt": "2027-01-13T06:17:11Z",
   "publishers": [
     {
       "keyId": "82b6e931e888fc41",
@@ -17,6 +17,13 @@
       "name": "VNCD Pro",
       "appIdPrefixes": [
         "vn.vncdpro.verifier"
+      ]
+    },
+    {
+      "keyId": "91cb3127c035c748",
+      "name": "AnWAF",
+      "appIdPrefixes": [
+        "vn.anwaf.webserver"
       ]
     }
   ],
@@ -1794,6 +1801,53 @@
           "releaseNotes": {
             "vi": "Thêm cộng tác, cổng khách, rà tách BOQ và đối chiếu qua AI. Giữ lịch sử xuất Excel và hỗ trợ nhập dữ liệu VNCD Pro từ WSL.",
             "en": "Adds collaboration, guest access, AI-assisted BOQ splitting and evidence review, Excel export history, and import from VNCD Pro on WSL."
+          }
+        }
+      ]
+    },
+    {
+      "appId": "vn.anwaf.webserver",
+      "slug": "webserver",
+      "name": {
+        "vi": "Webserver",
+        "en": "Webserver"
+      },
+      "description": {
+        "vi": "Reverse proxy, HTTPS và chứng thư ACME cho Website trên gateway của host.",
+        "en": "Reverse proxy, HTTPS and ACME certificates for Websites on the host gateway."
+      },
+      "icon": "app",
+      "publisher": "91cb3127c035c748",
+      "channels": [
+        "stable"
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "sequence": 1000,
+          "kind": "backend",
+          "channel": "stable",
+          "file": "webserver-backend-1.0.0.anospkg",
+          "size": 53424640,
+          "sha256": "833bbbb136e6bee3f924c5c79f3e545ecec83bf9dee21df493cda2e5349f1dae",
+          "minAnOS": "3.10.0",
+          "releaseNotes": {
+            "vi": "Bản 1.0.0: reverse proxy, 22 nhóm. Database, runtime/PHP và sao lưu hoãn tới 1.1.",
+            "en": "1.0.0: reverse proxy, 22 groups. Database, runtime/PHP and backups are deferred to 1.1."
+          }
+        },
+        {
+          "version": "1.0.0",
+          "sequence": 1000,
+          "kind": "ui",
+          "channel": "stable",
+          "file": "webserver-ui-1.0.0.anospkg",
+          "size": 975872,
+          "sha256": "141ff97c9f7282a84f1f0b63c7adad1b019e6a9dee74bf90d49b4f32dda5e45c",
+          "minAnOS": "3.10.0",
+          "releaseNotes": {
+            "vi": "Bản 1.0.0: reverse proxy, 22 nhóm. Database, runtime/PHP và sao lưu hoãn tới 1.1.",
+            "en": "1.0.0: reverse proxy, 22 groups. Database, runtime/PHP and backups are deferred to 1.1."
           }
         }
       ]
